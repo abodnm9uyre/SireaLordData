@@ -115,5 +115,14 @@
         "password": "aaa",
         "security_code": "شش",
         "gender": "ذكر"
+    },
+    {
+        "name": "عبد الرحيم",
+        "father": "محمد",
+        "lastname": "سليمان",
+        "phone": "سوريا +963 555999",
+        "password": "aa",
+        "security_code": "aa",
+        "gender": "ذكر"
     }
 ]
