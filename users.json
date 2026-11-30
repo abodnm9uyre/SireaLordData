@@ -52,5 +52,14 @@
         "password": "aa",
         "security_code": "شش",
         "gender": "ذكر"
+    },
+    {
+        "name": "hg",
+        "father": "ugh",
+        "lastname": "ugh",
+        "phone": "سوريا +963 955865555",
+        "password": "aa",
+        "security_code": "aa",
+        "gender": "ذكر"
     }
 ]
