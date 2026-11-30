@@ -25,5 +25,14 @@
         "password": "as123",
         "security_code": "jshhs",
         "gender": "ذكر"
+    },
+    {
+        "name": "محمد",
+        "father": "هتت",
+        "lastname": "تتت",
+        "phone": "سوريا +963 952585",
+        "password": "aa",
+        "security_code": "شش",
+        "gender": "ذكر"
     }
 ]
