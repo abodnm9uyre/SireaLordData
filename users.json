@@ -16,5 +16,14 @@
         "password": "as123",
         "security_code": "jkiyhn",
         "gender": "ذكر"
+    },
+    {
+        "name": "عبد الرحيم",
+        "father": "محمد",
+        "lastname": "سليمان",
+        "phone": "سوريا +963 937315008",
+        "password": "as123",
+        "security_code": "jshhs",
+        "gender": "ذكر"
     }
 ]
