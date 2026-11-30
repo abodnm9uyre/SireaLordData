@@ -7,5 +7,14 @@
         "password": "as1",
         "security_code": "gh",
         "gender": "ذكر"
+    },
+    {
+        "name": "محمد",
+        "father": "محمد",
+        "lastname": "محمد",
+        "phone": "سوريا +963 937315008",
+        "password": "as123",
+        "security_code": "jkiyhn",
+        "gender": "ذكر"
     }
 ]
