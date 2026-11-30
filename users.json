@@ -61,5 +61,14 @@
         "password": "aa",
         "security_code": "aa",
         "gender": "ذكر"
+    },
+    {
+        "name": "تعت",
+        "father": "تت",
+        "lastname": "هه",
+        "phone": "سوريا +963 55666",
+        "password": "aa",
+        "security_code": "شش",
+        "gender": "ذكر"
     }
 ]
