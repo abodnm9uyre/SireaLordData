@@ -134,5 +134,16 @@
         "password": "aa",
         "security_code": "شش",
         "gender": "ذكر"
+    },
+    {
+        "id": "884675738",
+        "name": "محمد",
+        "father": "نن",
+        "lastname": "خن",
+        "phone": "سوريا +963 6669",
+        "password": "aa",
+        "security_code": "شش",
+        "gender": "ذكر",
+        "coins": 0
     }
 ]
