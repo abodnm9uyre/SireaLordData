@@ -79,5 +79,14 @@
         "password": "aa",
         "security_code": "aa",
         "gender": "ذكر"
+    },
+    {
+        "name": "hs7j",
+        "father": "usu",
+        "lastname": "usj",
+        "phone": "سوريا +963 9946644",
+        "password": "aa",
+        "security_code": "aa",
+        "gender": "ذكر"
     }
 ]
