@@ -70,5 +70,14 @@
         "password": "aa",
         "security_code": "شش",
         "gender": "ذكر"
+    },
+    {
+        "name": "js",
+        "father": "js",
+        "lastname": "is",
+        "phone": "سوريا +963 5646649",
+        "password": "aa",
+        "security_code": "aa",
+        "gender": "ذكر"
     }
 ]
