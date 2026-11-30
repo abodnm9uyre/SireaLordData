@@ -43,5 +43,14 @@
         "password": "aa",
         "security_code": "شش",
         "gender": "ذكر"
+    },
+    {
+        "name": "اتس",
+        "father": "خيخ",
+        "lastname": "خيننء",
+        "phone": "سوريا +963 66464994",
+        "password": "aa",
+        "security_code": "شش",
+        "gender": "ذكر"
     }
 ]
