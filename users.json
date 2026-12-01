@@ -180,5 +180,17 @@
         "gender": "ذكر",
         "coins": 0,
         "liras": 0
+    },
+    {
+        "id": "567798699",
+        "name": "ju",
+        "father": "jj",
+        "lastname": "iu",
+        "phone": "سوريا +963 336",
+        "password": "7",
+        "security_code": "7",
+        "gender": "ذكر",
+        "coins": 0,
+        "liras": 0
     }
 ]
