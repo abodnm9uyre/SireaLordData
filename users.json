@@ -22,5 +22,17 @@
         "gender": "ذكر",
         "coins": 190,
         "liras": 0
+    },
+    {
+        "id": "142094197",
+        "name": "عبدو",
+        "father": "ت",
+        "lastname": "ت",
+        "phone": "سوريا +963 1",
+        "password": "1",
+        "security_code": "١",
+        "gender": "ذكر",
+        "coins": 0,
+        "liras": 0
     }
 ]
