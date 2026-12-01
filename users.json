@@ -156,5 +156,17 @@
         "security_code": "١١",
         "gender": "ذكر",
         "coins": 0
+    },
+    {
+        "id": "977700524",
+        "name": "عمر",
+        "father": "محمد",
+        "lastname": "سليمان",
+        "phone": "سوريا +963 22",
+        "password": "11",
+        "security_code": "١١",
+        "gender": "ذكر",
+        "coins": 0,
+        "liras": 0
     }
 ]
