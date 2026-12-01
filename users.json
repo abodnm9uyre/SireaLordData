@@ -25,6 +25,9 @@
         "password": "as123",
         "security_code": "jshhs",
         "gender": "ذكر"
+        "coins": 0,
+        "liras": 0,
+        "deleted": true
     },
     {
         "name": "محمد",
