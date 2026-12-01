@@ -167,7 +167,8 @@
         "security_code": "١١",
         "gender": "ذكر",
         "coins": 0,
-        "liras": 0
+        "liras": 0,
+        "deleted": true
     },
     {
         "id": "906586367",
