@@ -9,6 +9,7 @@
         "gender": "ذكر"
     },
     {
+        "id": "704544936",
         "name": "محمد",
         "father": "محمد",
         "lastname": "محمد",
@@ -16,6 +17,9 @@
         "password": "as123",
         "security_code": "jkiyhn",
         "gender": "ذكر"
+        "coins": 0,
+        "liras": 0,
+        "deleted": true
     },
     {
         "name": "عبد الرحيم",
