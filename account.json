@@ -324,6 +324,7 @@
         "amount": "500",
         "currency": "ليرة",
         "status": "success",
-        "timestamp": "٢٠٢٦-١٢-٠٣ ٢٣:٠٠:٠٩"
+        "timestamp": "٢٠٢٦-١٢-٠٣ ٢٣:٠٠:٠٩",
+        "seen_by_user": true
     }
 ]
