@@ -325,6 +325,7 @@
         "currency": "ليرة",
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٣:٠٠:٠٩",
-        "seen_by_user": true
+        "seen_by_user": true,
+        "deducted": true
     }
 ]
