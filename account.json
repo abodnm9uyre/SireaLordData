@@ -132,7 +132,7 @@
         "transaction_id": "٦٦٦٦",
         "amount": "50",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ١٢:٥١:٤١"
     },
     {
@@ -143,7 +143,7 @@
         "transaction_id": "تلتتت",
         "amount": "4500",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ١٢:٥٢:٠٤"
     }
 ]
