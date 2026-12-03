@@ -166,6 +166,7 @@
         "amount": "25",
         "currency": "دولار",
         "status": "success",
-        "timestamp": "٢٠٢٦-١٢-٠٣ ١٤:١٨:٤٠"
+        "timestamp": "٢٠٢٦-١٢-٠٣ ١٤:١٨:٤٠",
+        "deducted": true
     }
 ]
