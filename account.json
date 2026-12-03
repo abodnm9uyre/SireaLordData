@@ -178,6 +178,7 @@
         "amount": "425",
         "currency": "ليرة",
         "status": "success",
-        "timestamp": "٢٠٢٦-١٢-٠٣ ١٤:١٩:٥٢"
+        "timestamp": "٢٠٢٦-١٢-٠٣ ١٤:١٩:٥٢",
+        "deducted": true
     }
 ]
