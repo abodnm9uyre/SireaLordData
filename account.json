@@ -241,7 +241,8 @@
         "currency": "ليرة",
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٣٦:٢٢",
-        "coins_count": 1000
+        "coins_count": 1000,
+        "tokens_added": true
     },
     {
         "id": "615617780",
