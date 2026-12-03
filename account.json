@@ -177,7 +177,7 @@
         "transaction_id": "hhhh",
         "amount": "425",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ١٤:١٩:٥٢"
     }
 ]
