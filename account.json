@@ -277,7 +277,7 @@
         "transaction_id": "955588858",
         "amount": "8500",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٤١:٤٢",
         "coins_count": 1000
     }
