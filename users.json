@@ -8,7 +8,7 @@
         "password": "11",
         "security_code": "1",
         "gender": "ذكر",
-        "coins": 0,
+        "coins": "100",
         "liras": "1500",
         "usd": "100"
     }
