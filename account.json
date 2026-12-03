@@ -165,7 +165,7 @@
         "transaction_id": "myghuuhhh",
         "amount": "25",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ١٤:١٨:٤٠"
     }
 ]
