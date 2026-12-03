@@ -242,7 +242,8 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٣٦:٢٢",
         "coins_count": 1000,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     },
     {
         "id": "615617780",
@@ -255,7 +256,8 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٣٩:٣٥",
         "coins_count": 100,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     },
     {
         "id": "615617780",
@@ -268,7 +270,8 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٤٠:٤٨",
         "coins_count": 1000,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     },
     {
         "id": "615617780",
@@ -281,7 +284,8 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٤١:٤٢",
         "coins_count": 1000,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     },
     {
         "id": "615617780",
@@ -294,6 +298,7 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٢:٥٠:٠٧",
         "coins_count": 1000,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     }
 ]
