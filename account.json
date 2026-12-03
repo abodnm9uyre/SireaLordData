@@ -323,7 +323,7 @@
         "transaction_id": "ihgu6yfftyuyffhjihhhhhhhhhhhhhhh",
         "amount": "500",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٣:٠٠:٠٩"
     }
 ]
