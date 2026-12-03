@@ -154,7 +154,7 @@
         "transaction_id": "تتت",
         "amount": "900",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ١٣:٠١:٤٩"
     }
 ]
