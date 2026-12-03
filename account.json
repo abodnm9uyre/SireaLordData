@@ -77,7 +77,7 @@
         "transaction_id": "19b7ce4f3322e4a5e32b4d42df6216d5",
         "amount": "25",
         "currency": "دولار",
-        "status": "failed",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٣ ١٢:٢٩:٥٠"
     }
 ]
