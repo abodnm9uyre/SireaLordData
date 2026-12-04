@@ -21,7 +21,7 @@
         "password": "11111111",
         "security_code": "1",
         "gender": "ذكر",
-        "coins": 0,
+        "coins": "50",
         "liras": 0,
         "usd": 0
     }
