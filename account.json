@@ -340,5 +340,17 @@
         "timestamp": "٢٠٢٦-١٢-٠٣ ٢٣:٠٦:٥٥",
         "deducted": true,
         "seen_by_user": true
+    },
+    {
+        "id": "667578627",
+        "name": "صهيب",
+        "phone": "سوريا +963 956595555",
+        "type": "إيداع",
+        "transaction_id": "955585555",
+        "amount": "490",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٠٤ ٢١:٥١:٤٦",
+        "coins_count": 50
     }
 ]
