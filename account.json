@@ -464,6 +464,7 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٥ ١١:٣٧:٢٥",
         "coins_count": 1000,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     }
 ]
