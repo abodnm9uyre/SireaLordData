@@ -475,7 +475,7 @@
         "transaction_id": "jyuyyyyyy66gygyyyuuhuhhhhuhhhhhh",
         "amount": "350",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٥ ٢٠:٥٣:٢٧"
     }
 ]
