@@ -463,6 +463,7 @@
         "currency": "ليرة",
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٥ ١١:٣٧:٢٥",
-        "coins_count": 1000
+        "coins_count": 1000,
+        "tokens_added": true
     }
 ]
