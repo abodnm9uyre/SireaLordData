@@ -408,7 +408,8 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٥ ١٠:١٦:٠٨",
         "coins_count": 100,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     },
     {
         "id": "667578627",
@@ -421,7 +422,8 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٥ ١٠:٥١:٤١",
         "coins_count": 100,
-        "tokens_added": true
+        "tokens_added": true,
+        "seen_by_user": true
     },
     {
         "id": "667578627",
