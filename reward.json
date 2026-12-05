@@ -1,0 +1,30 @@
+[
+  {
+    "text": "5",
+    "image_url": "https://raw.githubusercontent.com/abodnm9uyre/SireaLordData/main/coin.png",
+    "weight": 30,
+    "type": "token",
+    "amount": 5
+  },
+  {
+    "text": "حظ أوفر",
+    "image_url": "",
+    "weight": 40,
+    "type": "none",
+    "amount": 0
+  },
+  {
+    "text": "10",
+    "image_url": "https://raw.githubusercontent.com/abodnm9uyre/SireaLordData/main/coin.png",
+    "weight": 20,
+    "type": "token",
+    "amount": 10
+  },
+  {
+    "text": "50 ل.س",
+    "image_url": "",
+    "weight": 10,
+    "type": "lira",
+    "amount": 50
+  }
+]
