@@ -489,6 +489,7 @@
         "amount": "150",
         "currency": "ليرة",
         "status": "success",
-        "timestamp": "٢٠٢٦-١٢-٠٥ ٢١:٠٢:٤٢"
+        "timestamp": "٢٠٢٦-١٢-٠٥ ٢١:٠٢:٤٢",
+        "seen_by_user": true
     }
 ]
