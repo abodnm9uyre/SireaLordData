@@ -447,7 +447,7 @@
         "transaction_id": "112212555",
         "amount": "2500",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٥ ١١:٣٥:٠٢",
         "coins_count": 250
     }
