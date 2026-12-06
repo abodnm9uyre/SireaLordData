@@ -517,5 +517,17 @@
         "status": "pending",
         "timestamp": "٢٠٢٦-١٢-٠٦ ٢١:٣١:٤٨",
         "coins_count": 50
+    },
+    {
+        "id": "795704936",
+        "name": "عبد الرحيم",
+        "phone": "سوريا +963 937315008",
+        "type": "إيداع",
+        "transaction_id": "958955855",
+        "amount": "50",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٠٦ ٢١:٤٥:١٧",
+        "coins_count": 0
     }
 ]
