@@ -570,6 +570,7 @@
         "currency": "ليرة",
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٦ ٢٢:٠٤:٢٠",
-        "coins_count": 500
+        "coins_count": 500,
+        "seen_by_user": true
     }
 ]
