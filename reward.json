@@ -37,8 +37,8 @@
   {
     "text": "هاتف ريدمي نوت 14",
     "image_url": "https://cityupload.io/2026/12/10400720-1619.jpg",
-    "weight": 80,
-    "type": "none",
+    "weight": 0,
+    "type": "lira",
     "amount": 50
    },
   {
