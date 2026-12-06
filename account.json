@@ -630,6 +630,7 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٦ ٢٢:٢٦:٤٩",
         "deposit_type": "money",
-        "coins_count": 0
+        "coins_count": 0,
+        "tokens_added": true
     }
 ]
