@@ -588,5 +588,18 @@
         "coins_count": 1000,
         "seen_by_user": true,
         "tokens_added": true
+    },
+    {
+        "id": "795704936",
+        "name": "عبد الرحيم",
+        "phone": "سوريا +963 937315008",
+        "type": "إيداع",
+        "transaction_id": "655555555",
+        "amount": "150",
+        "currency": "دولار",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٠٦ ٢٢:١٧:٣٥",
+        "deposit_type": "money",
+        "coins_count": 0
     }
 ]
