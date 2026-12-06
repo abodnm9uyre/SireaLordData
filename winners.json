@@ -1,0 +1,12 @@
+[
+  {
+    "name": "عبد الرحيم محمد سليمان",
+    "prize": "ريدي نوت 14",
+    "image_url": "https://example.com/phone.png"
+  },
+  {
+    "name": "محمد أحمد",
+    "prize": "10 دولار",
+    "image_url": "https://example.com/cash.png"
+  }
+]
