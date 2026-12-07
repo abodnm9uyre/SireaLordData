@@ -731,7 +731,7 @@
         "transaction_id": "622158556",
         "amount": "5000",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٧ ١١:١٠:٢٠",
         "deposit_type": "money",
         "coins_count": 0,
