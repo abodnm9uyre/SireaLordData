@@ -752,5 +752,20 @@
         "deducted": true,
         "refunded": false,
         "seen_by_user": true
+    },
+    {
+        "id": "183910885",
+        "name": "عبدو",
+        "phone": "سوريا +963 9255521555",
+        "type": "سحب",
+        "transaction_id": "jttuyyyy5ree34rguuuhhhhhttgggyuu",
+        "amount": "150",
+        "currency": "دولار",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٠٧ ١١:١٩:٣٧",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
