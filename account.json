@@ -737,5 +737,20 @@
         "coins_count": 0,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "183910885",
+        "name": "عبدو",
+        "phone": "سوريا +963 9255521555",
+        "type": "سحب",
+        "transaction_id": "j6yu6tgy5tyuuhyythhhhhhyuuuuuuyu",
+        "amount": "500",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٠٧ ١١:١٢:٠٤",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
