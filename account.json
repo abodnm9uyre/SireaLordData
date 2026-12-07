@@ -794,7 +794,7 @@
         "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٧ ١٤:١٣:٣٢",
         "deposit_type": "money",
-        "deducted": false,
+        "deducted": true,
         "refunded": false,
         "seen_by_user": true
     }
