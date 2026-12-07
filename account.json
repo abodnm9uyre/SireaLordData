@@ -702,7 +702,7 @@
         "transaction_id": "655555888",
         "amount": "4500",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٧ ١٠:٣٩:٥٨",
         "deposit_type": "token",
         "coins_count": 500,
