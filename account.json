@@ -642,7 +642,7 @@
         "transaction_id": "986552225",
         "amount": "200",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٧ ١٠:٢١:١٢",
         "deposit_type": "money",
         "coins_count": 0,
