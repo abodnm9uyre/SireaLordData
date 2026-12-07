@@ -761,7 +761,7 @@
         "transaction_id": "jttuyyyy5ree34rguuuhhhhhttgggyuu",
         "amount": "150",
         "currency": "دولار",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٠٧ ١١:١٩:٣٧",
         "deposit_type": "money",
         "deducted": true,
