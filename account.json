@@ -657,7 +657,7 @@
         "transaction_id": "625521555",
         "amount": "50",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٧ ١٠:٢٢:٤٧",
         "deposit_type": "money",
         "coins_count": 0,
