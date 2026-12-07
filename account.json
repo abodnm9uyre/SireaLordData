@@ -781,6 +781,6 @@
         "deposit_type": "money",
         "deducted": true,
         "refunded": true,
-        "seen_by_user": false
+        "seen_by_user": true
     }
 ]
