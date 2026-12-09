@@ -208,5 +208,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-09 11:48:52"
+    },
+    {
+        "player_name": "عبد الرحيم",
+        "player_phone": "سوريا +963 937315008",
+        "prize_text": "10",
+        "prize_type": "token",
+        "time": "2026-12-09 12:34:17"
     }
 ]
