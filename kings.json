@@ -6,28 +6,14 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 5,
-            "status": "finished",
+            "status": "active",
             "rules": "* 🥇 المركز الأول: 10$ * 🥈 المركز الثاني: 7$ * 🥉 المركز الثالث: 5$",
             "prize_paid": true,
             "winners": [
                 {
                     "rank": 1,
-                    "name": "حسن",
-                    "phone": "سوريا +963 962455185",
-                    "prize": 10,
-                    "prize_currency": "usd"
-                },
-                {
-                    "rank": 2,
-                    "name": "عبد الرحيم",
-                    "phone": "سوريا +963 937315008",
-                    "prize": 7,
-                    "prize_currency": "usd"
-                },
-                {
-                    "rank": 3,
-                    "name": "عمر",
-                    "phone": "سوريا +963 621565588",
+                    "name": "علي",
+                    "phone": "سوريا +963 9821552245",
                     "prize": 5,
                     "prize_currency": "usd"
                 }
