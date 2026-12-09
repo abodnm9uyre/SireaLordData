@@ -40,5 +40,19 @@
         "coins": 0,
         "liras": 0,
         "usd": "4.0"
+    },
+    {
+        "id": "596352784",
+        "name": "عمر",
+        "father": "محمد",
+        "lastname": "خالد",
+        "phone": "سوريا +963 621565588",
+        "password": "00000000",
+        "security_code": "ج",
+        "gender": "ذكر",
+        "governorate": "الرقة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
