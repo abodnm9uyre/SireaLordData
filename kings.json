@@ -5,7 +5,7 @@
             "title": "عجلة الملوك الصغرى",
             "entry_fee": 1,
             "currency": "usd",
-            "max_players": 25,
+            "max_players": 5,
             "status": "waiting",
             "rules": "🏆 جوائز المسابقة:\n\n🥇 المركز الأول: 10$\n🥈 المركز الثاني: 7$\n🥉 المركز الثالث: 5$\n\n⏰ السحب عند اكتمال 25 مشترك",
             "prize_paid": false,
