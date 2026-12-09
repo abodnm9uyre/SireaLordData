@@ -26,5 +26,19 @@
         "coins": "0",
         "liras": "3500",
         "usd": "200.0"
+    },
+    {
+        "id": "867604789",
+        "name": "علي",
+        "father": "محمد",
+        "lastname": "سليمان",
+        "phone": "سوريا +963 9821552245",
+        "password": "00000000",
+        "security_code": "p",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
