@@ -809,7 +809,7 @@
         "transaction_id": "jyyyyyt67iwjwjwjjwhwhshhshshshhs",
         "amount": "10000",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٠٩ ١١:٥١:٤٠",
         "deposit_type": "money",
         "deducted": false,
