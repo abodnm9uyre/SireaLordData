@@ -1,26 +1,44 @@
 [
-  {
-    "name": "خالد ياسر الرفاعي",
-    "prize": "ريدمي نوت 14",
-    "governorate": "درعا",
-    "image_url": "https://cityupload.io/2026/12/FB-IMG-1796561337612.jpg"
-  },
-  {
-    "name": "محمد نعيم فجر",
-    "prize": "150 دولار",
-    "governorate": "حلب",
-    "image_url": "https://cityupload.io/2026/12/FB-IMG-1796561370568.jpg"
-  },
-  {
-    "name": "عمر محمد بحري",
-    "prize": "50 دولار",
-    "governorate": "دمشق",
-    "image_url": "https://g.top4top.io/p_3992mwslz2.jpg"
-  },
-  {
-    "name": "لارا علي كالي",
-    "prize": "5000 ل.س",
-    "governorate": "حمص",
-    "image_url": "https://i.top4top.io/p_39921oyr54.jpg"
-  }
+    {
+        "name": "خالد ياسر الرفاعي",
+        "prize": "ريدمي نوت 14",
+        "governorate": "درعا",
+        "image_url": "https:\/\/cityupload.io\/2026\/12\/FB-IMG-1796561337612.jpg"
+    },
+    {
+        "name": "محمد نعيم فجر",
+        "prize": "150 دولار",
+        "governorate": "حلب",
+        "image_url": "https:\/\/cityupload.io\/2026\/12\/FB-IMG-1796561370568.jpg"
+    },
+    {
+        "name": "عمر محمد بحري",
+        "prize": "50 دولار",
+        "governorate": "دمشق",
+        "image_url": "https:\/\/g.top4top.io\/p_3992mwslz2.jpg"
+    },
+    {
+        "name": "لارا علي كالي",
+        "prize": "5000 ل.س",
+        "governorate": "حمص",
+        "image_url": "https:\/\/i.top4top.io\/p_39921oyr54.jpg"
+    },
+    {
+        "name": "حسن",
+        "prize": "عجلة الملوك الصغرى - المركز 1: 10$",
+        "governorate": "",
+        "image_url": ""
+    },
+    {
+        "name": "عبد الرحيم",
+        "prize": "عجلة الملوك الصغرى - المركز 2: 7$",
+        "governorate": "",
+        "image_url": ""
+    },
+    {
+        "name": "عمر",
+        "prize": "عجلة الملوك الصغرى - المركز 3: 5$",
+        "governorate": "",
+        "image_url": ""
+    }
 ]
