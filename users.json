@@ -65,8 +65,8 @@
         "security_code": "خ",
         "gender": "ذكر",
         "governorate": "طرطوس",
-        "coins": 0,
-        "liras": 0,
+        "coins": "500",
+        "liras": "0",
         "usd": "14.0"
     }
 ]
