@@ -73,6 +73,19 @@
             "winners": [],
             "players": [],
             "created_at": "2026-12-09 15:00:00"
+        },
+        {
+            "wheel_id": "wheel_1796833761816",
+            "title": "عجلة ملوك",
+            "entry_fee": 1,
+            "currency": "usd",
+            "max_players": 15,
+            "status": "waiting",
+            "rules": "اول اسم يتم اختياره يفوز \n\nالمركز الأول 5$\n\nالمركز الثاني 3$",
+            "prize_paid": false,
+            "winners": [],
+            "players": [],
+            "created_at": "2026-12-09 19:29:21"
         }
     ]
 }
