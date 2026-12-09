@@ -798,5 +798,20 @@
         "deducted": true,
         "refunded": false,
         "seen_by_user": true
+    },
+    {
+        "id": "795704936",
+        "name": "عبد الرحيم",
+        "phone": "سوريا +963 937315008",
+        "type": "سحب",
+        "transaction_id": "jyyyyyt67iwjwjwjjwhwhshhshshshhs",
+        "amount": "10000",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٠٩ ١١:٥١:٤٠",
+        "deposit_type": "money",
+        "deducted": false,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
