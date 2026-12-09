@@ -516,7 +516,8 @@
         "currency": "دولار",
         "status": "pending",
         "timestamp": "٢٠٢٦-١٢-٠٦ ٢١:٣١:٤٨",
-        "coins_count": 50
+        "coins_count": 50,
+        "seen_by_user": true
     },
     {
         "id": "795704936",
