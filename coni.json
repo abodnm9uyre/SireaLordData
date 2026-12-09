@@ -20,8 +20,8 @@
         {
             "id": "pack_3",
             "coins": 250,
-            "price": 2500,
-            "usd_price": 0.17,
+            "price": 1200,
+            "usd_price": 7.75,
             "label": "الأكثر مبيعاً",
             "available": true
         },
