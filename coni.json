@@ -12,8 +12,8 @@
         {
             "id": "pack_2",
             "coins": 100,
-            "price": 900,
-            "usd_price": 0.06,
+            "price": 550,
+            "usd_price": 6,
             "label": "",
             "available": true
         },
