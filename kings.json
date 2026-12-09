@@ -12,9 +12,23 @@
             "winners": [
                 {
                     "rank": 1,
-                    "name": "علي",
-                    "phone": "سوريا +963 9821552245",
+                    "name": "عبد الرحيم",
+                    "phone": "سوريا +963 937315008",
                     "prize": 5,
+                    "prize_currency": "usd"
+                },
+                {
+                    "rank": 2,
+                    "name": "عمر",
+                    "phone": "سوريا +963 621565588",
+                    "prize": 4,
+                    "prize_currency": "usd"
+                },
+                {
+                    "rank": 3,
+                    "name": "عبدو",
+                    "phone": "سوريا +963 9255521555",
+                    "prize": 3,
                     "prize_currency": "usd"
                 }
             ],
