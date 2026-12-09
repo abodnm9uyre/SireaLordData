@@ -824,7 +824,7 @@
         "transaction_id": "j6thyytrr55yfhji7ujuygghuhhhhhhg",
         "amount": "14",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٠٩ ١٧:٥٣:٣٤",
         "deposit_type": "money",
         "deducted": true,
