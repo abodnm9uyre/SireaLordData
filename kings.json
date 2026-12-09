@@ -62,19 +62,6 @@
             "created_at": "2026-12-09 14:00:00"
         },
         {
-            "wheel_id": "wheel_2",
-            "title": "عجلة الملوك الكبرى",
-            "entry_fee": 250,
-            "currency": "lira",
-            "max_players": 50,
-            "status": "waiting",
-            "rules": "🏆 جوائز المسابقة:\n\n🥇 المركز الأول: 5000 ليرة\n🥈 المركز الثاني: 2000 ليرة",
-            "prize_paid": false,
-            "winners": [],
-            "players": [],
-            "created_at": "2026-12-09 15:00:00"
-        },
-        {
             "wheel_id": "wheel_1796833761816",
             "title": "عجلة ملوك",
             "entry_fee": 1,
