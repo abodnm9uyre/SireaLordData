@@ -1,45 +1,45 @@
 {
-  "exchange_rate": 15000,
-  "packages": [
-    {
-      "id": "pack_1",
-      "coins": 50,
-      "price": 490,
-      "usd_price": 0.03,
-      "label": "",
-      "available": true
-    },
-    {
-      "id": "pack_2",
-      "coins": 100,
-      "price": 900,
-      "usd_price": 0.06,
-      "label": "",
-      "available": true
-    },
-    {
-      "id": "pack_3",
-      "coins": 250,
-      "price": 2500,
-      "usd_price": 0.17,
-      "label": "الأكثر مبيعاً",
-      "available": true
-    },
-    {
-      "id": "pack_4",
-      "coins": 500,
-      "price": 4500,
-      "usd_price": 0.30,
-      "label": "عرض خاص",
-      "available": true
-    },
-    {
-      "id": "pack_5",
-      "coins": 1000,
-      "price": 8500,
-      "usd_price": 0.57,
-      "label": "أفضل قيمة",
-      "available": true
-    }
-  ]
+    "exchange_rate": 151,
+    "packages": [
+        {
+            "id": "pack_1",
+            "coins": 50,
+            "price": 300,
+            "usd_price": 2.5,
+            "label": "موصى به",
+            "available": true
+        },
+        {
+            "id": "pack_2",
+            "coins": 100,
+            "price": 900,
+            "usd_price": 0.06,
+            "label": "",
+            "available": true
+        },
+        {
+            "id": "pack_3",
+            "coins": 250,
+            "price": 2500,
+            "usd_price": 0.17,
+            "label": "الأكثر مبيعاً",
+            "available": true
+        },
+        {
+            "id": "pack_4",
+            "coins": 500,
+            "price": 4500,
+            "usd_price": 0.3,
+            "label": "عرض خاص",
+            "available": true
+        },
+        {
+            "id": "pack_5",
+            "coins": 1000,
+            "price": 8500,
+            "usd_price": 0.57,
+            "label": "أفضل قيمة",
+            "available": true
+        }
+    ]
 }
