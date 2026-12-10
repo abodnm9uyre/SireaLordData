@@ -52,7 +52,7 @@
         "text": "100 $",
         "image_url": "",
         "weight": 1,
-        "type": "usd",
+        "type": "lira",
         "amount": 100
     }
 ]
