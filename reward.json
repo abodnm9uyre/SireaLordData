@@ -75,5 +75,12 @@
         "weight": 60,
         "type": "none",
         "amount": 0
+    },
+    {
+        "text": "15000 ل.س",
+        "image_url": "",
+        "weight": 0,
+        "type": "lira",
+        "amount": 15000
     }
 ]
