@@ -56,9 +56,9 @@
         "amount": 100
     },
     {
-        "text": "50$",
+        "text": "50 $",
         "image_url": "",
-        "weight": 2,
+        "weight": 1,
         "type": "lira",
         "amount": 50
     },
