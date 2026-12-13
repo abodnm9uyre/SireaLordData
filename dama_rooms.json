@@ -1,32 +1,32 @@
 {
-    "matches": [
-        {
-            "match_id": "dama_1",
-            "entry_fee": 2,
-            "currency": "usd",
-            "prize": 3.5,
-            "status": "waiting",
-            "board_state": "2222222222222222000000000000000000000000001000001101111111111111",
-            "current_turn": "2",
-            "player1_id": "795704936",
-            "player1_name": "عبد الرحيم",
-            "player2_id": "",
-            "player2_name": "",
-            "created_at": "2026-12-13 10:00:00"
-        },
-        {
-            "match_id": "dama_2",
-            "entry_fee": 300,
-            "currency": "lira",
-            "prize": 500,
-            "status": "waiting",
-            "board_state": "2222222222222222000000000000000000000000001000001110111111111111",
-            "current_turn": "2",
-            "player1_id": "795704936",
-            "player1_name": "عبد الرحيم",
-            "player2_id": "",
-            "player2_name": "",
-            "created_at": "2026-12-13 10:05:00"
-        }
-    ]
+  "matches": [
+    {
+      "match_id": "dama_1",
+      "entry_fee": 2,
+      "currency": "usd",
+      "prize": 3.5,
+      "status": "waiting",
+      "board_state": "",
+      "current_turn": "1",
+      "player1_id": "",
+      "player1_name": "",
+      "player2_id": "",
+      "player2_name": "",
+      "created_at": "2026-12-13 10:00:00"
+    },
+    {
+      "match_id": "dama_2",
+      "entry_fee": 300,
+      "currency": "lira",
+      "prize": 500,
+      "status": "waiting",
+      "board_state": "",
+      "current_turn": "1",
+      "player1_id": "",
+      "player1_name": "",
+      "player2_id": "",
+      "player2_name": "",
+      "created_at": "2026-12-13 10:05:00"
+    }
+  ]
 }
