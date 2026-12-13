@@ -12,33 +12,6 @@
             "winners": [],
             "players": [],
             "created_at": "2026-12-09 19:29:21"
-        },
-        {
-            "wheel_id": "wheel_1797153506991",
-            "title": "مم",
-            "entry_fee": 1,
-            "currency": "usd",
-            "max_players": 1,
-            "status": "finished",
-            "rules": "ت",
-            "prize_paid": true,
-            "winners": [
-                {
-                    "rank": 1,
-                    "name": "حسن",
-                    "phone": "سوريا +963 962455185",
-                    "prize": 1,
-                    "prize_currency": "usd"
-                }
-            ],
-            "players": [
-                {
-                    "name": "حسن",
-                    "phone": "سوريا +963 962455185",
-                    "id": "762737745"
-                }
-            ],
-            "created_at": "2026-12-13 12:18:26"
         }
     ]
 }
