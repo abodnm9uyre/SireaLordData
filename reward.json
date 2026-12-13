@@ -96,5 +96,12 @@
         "weight": 1,
         "type": "lira",
         "amount": 5000
+    },
+    {
+        "text": "1500",
+        "image_url": "",
+        "weight": 1,
+        "type": "lira",
+        "amount": 1500
     }
 ]
