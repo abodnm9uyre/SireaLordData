@@ -80,9 +80,9 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 1,
-            "status": "active",
+            "status": "finished",
             "rules": "ت",
-            "prize_paid": false,
+            "prize_paid": true,
             "winners": [
                 {
                     "rank": 1,
