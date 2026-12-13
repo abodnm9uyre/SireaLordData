@@ -82,5 +82,19 @@
         "coins": "0",
         "liras": "200",
         "usd": "6.0"
+    },
+    {
+        "id": "820889570",
+        "name": "عمر",
+        "father": "محمد",
+        "lastname": "سليمان",
+        "phone": "سوريا +963 965652852",
+        "password": "00000000",
+        "security_code": "123",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
