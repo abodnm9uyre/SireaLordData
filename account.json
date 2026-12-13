@@ -914,7 +914,7 @@
         "transaction_id": "hrgtrfgfdfgtrfvgttttttytffrert33",
         "amount": "1000",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-١٣ ٢١:٠٥:٤٣",
         "deposit_type": "money",
         "deducted": true,
