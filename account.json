@@ -905,5 +905,20 @@
         "coins_count": 0,
         "tokens_added": true,
         "seen_by_user": false
+    },
+    {
+        "id": "684681708",
+        "name": "علي",
+        "phone": "سوريا +963 935148247",
+        "type": "سحب",
+        "transaction_id": "hrgtrfgfdfgtrfvgttttttytffrert33",
+        "amount": "1000",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-١٣ ٢١:٠٥:٤٣",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
