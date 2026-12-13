@@ -397,5 +397,12 @@
         "prize_text": "100 ل.س",
         "prize_type": "lira",
         "time": "2026-12-13 18:26:43"
+    },
+    {
+        "player_name": "عبد الرحيم محمد سليمان",
+        "player_phone": "سوريا +963 937315008",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-13 18:26:57"
     }
 ]
