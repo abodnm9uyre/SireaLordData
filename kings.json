@@ -25,6 +25,19 @@
             "winners": [],
             "players": [],
             "created_at": "2026-12-13 12:35:03"
+        },
+        {
+            "wheel_id": "wheel_1797183134476",
+            "title": "مم",
+            "entry_fee": 6,
+            "currency": "usd",
+            "max_players": 8,
+            "status": "waiting",
+            "rules": "ااا",
+            "prize_paid": false,
+            "winners": [],
+            "players": [],
+            "created_at": "2026-12-13 20:32:14"
         }
     ]
 }
