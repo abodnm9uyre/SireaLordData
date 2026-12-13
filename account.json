@@ -899,7 +899,7 @@
         "transaction_id": "982585258",
         "amount": "1000",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-١٣ ٢١:٠٣:٣٩",
         "deposit_type": "money",
         "coins_count": 0,
