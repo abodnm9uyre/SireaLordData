@@ -7,10 +7,10 @@
         "amount": 5
     },
     {
-        "text": "حظ أوفر",
+        "text": "50",
         "image_url": "",
-        "weight": 40,
-        "type": "none",
+        "weight": 10,
+        "type": "token",
         "amount": 0
     },
     {
