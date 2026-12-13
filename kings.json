@@ -80,10 +80,18 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 1,
-            "status": "full",
+            "status": "active",
             "rules": "ت",
             "prize_paid": false,
-            "winners": [],
+            "winners": [
+                {
+                    "rank": 1,
+                    "name": "حسن",
+                    "phone": "سوريا +963 962455185",
+                    "prize": 1,
+                    "prize_currency": "usd"
+                }
+            ],
             "players": [
                 {
                     "name": "حسن",
