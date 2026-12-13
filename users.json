@@ -37,8 +37,8 @@
         "security_code": "p",
         "gender": "ذكر",
         "governorate": "دير الزور",
-        "coins": 0,
-        "liras": 0,
+        "coins": "0",
+        "liras": "0",
         "usd": "4.0"
     },
     {
@@ -51,8 +51,8 @@
         "security_code": "ج",
         "gender": "ذكر",
         "governorate": "الرقة",
-        "coins": 0,
-        "liras": 0,
+        "coins": "0",
+        "liras": "0",
         "usd": "9.0"
     },
     {
