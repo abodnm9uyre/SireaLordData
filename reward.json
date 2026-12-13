@@ -21,11 +21,11 @@
         "amount": 10
     },
     {
-        "text": "50 ل.س",
+        "text": "حظ أوفر",
         "image_url": "",
-        "weight": 10,
-        "type": "lira",
-        "amount": 50
+        "weight": 80,
+        "type": "none",
+        "amount": 0
     },
     {
         "text": "حظ أوفر",
