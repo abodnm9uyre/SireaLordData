@@ -68,5 +68,19 @@
         "coins": "455",
         "liras": "0",
         "usd": "1.0"
+    },
+    {
+        "id": "760061590",
+        "name": "محمد",
+        "father": "ممي",
+        "lastname": "٨سخسخ",
+        "phone": "سوريا +963 943616191",
+        "password": "00000000",
+        "security_code": "ج",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
