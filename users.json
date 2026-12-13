@@ -79,8 +79,8 @@
         "security_code": "ج",
         "gender": "ذكر",
         "governorate": "دير الزور",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "0",
+        "liras": "500",
+        "usd": "10"
     }
 ]
