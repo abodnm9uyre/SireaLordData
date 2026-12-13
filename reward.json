@@ -129,7 +129,7 @@
         "text": "100ل.س",
         "image_url": "",
         "weight": 15,
-        "type": "token",
+        "type": "lira",
         "amount": 100
     }
 ]
