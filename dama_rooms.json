@@ -1,11 +1,28 @@
-[
+{
+  "matches": [
     {
-        "room_code": "894200",
-        "player1_id": "760061590",
-        "player1_name": "محمد",
-        "player2_id": "",
-        "player2_name": "",
-        "status": "waiting",
-        "board_state": ""
+      "match_id": "dama_1",
+      "entry_fee": 2,
+      "currency": "usd",
+      "prize": 3.5,
+      "status": "waiting",
+      "player1_id": "",
+      "player1_name": "",
+      "player2_id": "",
+      "player2_name": "",
+      "created_at": "2026-12-13 10:00:00"
+    },
+    {
+      "match_id": "dama_2",
+      "entry_fee": 300,
+      "currency": "lira",
+      "prize": 500,
+      "status": "waiting",
+      "player1_id": "",
+      "player1_name": "",
+      "player2_id": "",
+      "player2_name": "",
+      "created_at": "2026-12-13 10:05:00"
     }
-]
+  ]
+}
