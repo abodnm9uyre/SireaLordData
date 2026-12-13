@@ -903,7 +903,7 @@
         "timestamp": "٢٠٢٦-١٢-١٣ ٢١:٠٣:٣٩",
         "deposit_type": "money",
         "coins_count": 0,
-        "tokens_added": false,
+        "tokens_added": true,
         "seen_by_user": false
     }
 ]
