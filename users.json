@@ -110,5 +110,19 @@
         "coins": 0,
         "liras": "1000",
         "usd": 0
+    },
+    {
+        "id": "917639609",
+        "name": "علي",
+        "father": "خنن",
+        "lastname": "تت",
+        "phone": "سوريا +963 9655255225",
+        "password": "00000000",
+        "security_code": "٠",
+        "gender": "ذكر",
+        "governorate": "طرطوس",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
