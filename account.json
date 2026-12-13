@@ -884,7 +884,7 @@
         "transaction_id": "uwiuw7e73hheueuuijejiisieueuue7u",
         "amount": "5",
         "currency": "دولار",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-١٣ ١٧:٤٩:١٤",
         "deposit_type": "money",
         "deducted": true,
