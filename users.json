@@ -108,7 +108,7 @@
         "gender": "ذكر",
         "governorate": "إدلب",
         "coins": 0,
-        "liras": 0,
+        "liras": "1000",
         "usd": 0
     }
 ]
