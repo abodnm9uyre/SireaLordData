@@ -68,5 +68,12 @@
         "weight": 3,
         "type": "lira",
         "amount": 5
+    },
+    {
+        "text": "حظ أوفر",
+        "image_url": "",
+        "weight": 60,
+        "type": "none",
+        "amount": 0
     }
 ]
