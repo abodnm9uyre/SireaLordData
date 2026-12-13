@@ -56,11 +56,11 @@
         "amount": 100
     },
     {
-        "text": "500 ل.س",
+        "text": "50$",
         "image_url": "",
         "weight": 2,
         "type": "lira",
-        "amount": 500
+        "amount": 50
     },
     {
         "text": "5$",
