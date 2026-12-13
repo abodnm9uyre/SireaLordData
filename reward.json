@@ -124,5 +124,12 @@
         "weight": 15,
         "type": "lira",
         "amount": 150
+    },
+    {
+        "text": "100ل.س",
+        "image_url": "",
+        "weight": 15,
+        "type": "token",
+        "amount": 150
     }
 ]
