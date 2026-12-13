@@ -98,11 +98,11 @@
         "amount": 5000
     },
     {
-        "text": "1500ل.س",
+        "text": "حظ أوفر",
         "image_url": "",
-        "weight": 1,
-        "type": "lira",
-        "amount": 1500
+        "weight": 90,
+        "type": "none",
+        "amount": 0
     },
     {
         "text": "500ل.س",
