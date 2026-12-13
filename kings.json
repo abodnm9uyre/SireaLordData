@@ -80,11 +80,17 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 1,
-            "status": "waiting",
+            "status": "full",
             "rules": "ت",
             "prize_paid": false,
             "winners": [],
-            "players": [],
+            "players": [
+                {
+                    "name": "حسن",
+                    "phone": "سوريا +963 962455185",
+                    "id": "762737745"
+                }
+            ],
             "created_at": "2026-12-13 12:18:26"
         }
     ]
