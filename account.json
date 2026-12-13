@@ -890,5 +890,20 @@
         "deducted": true,
         "refunded": true,
         "seen_by_user": true
+    },
+    {
+        "id": "684681708",
+        "name": "علي",
+        "phone": "سوريا +963 935148247",
+        "type": "إيداع",
+        "transaction_id": "982585258",
+        "amount": "1000",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-١٣ ٢١:٠٣:٣٩",
+        "deposit_type": "money",
+        "coins_count": 0,
+        "tokens_added": false,
+        "seen_by_user": false
     }
 ]
