@@ -1,27 +1,6 @@
 {
     "matches": [
         {
-            "match_id": "timing_2",
-            "entry_fee": 300,
-            "currency": "lira",
-            "prize": 500,
-            "status": "finished",
-            "player1_id": "171444320",
-            "player1_name": "طح",
-            "player1_distance": 0.07714289426803589,
-            "player1_position": 0.4228571355342865,
-            "player1_ready": true,
-            "player2_id": "795704936",
-            "player2_name": "عبد الرحيم",
-            "player2_distance": 0.08923077583312988,
-            "player2_position": 0.5892307758331299,
-            "player2_ready": true,
-            "winner_id": "171444320",
-            "winner_name": "طح",
-            "prize_paid": false,
-            "created_at": "2026-12-14 10:05:00"
-        },
-        {
             "match_id": "q1",
             "entry_fee": 1,
             "currency": "usd",
