@@ -24,7 +24,7 @@
             "entry_fee": 300,
             "currency": "lira",
             "prize": 500,
-            "status": "playing",
+            "status": "finished",
             "player1_id": "795704936",
             "player1_name": "",
             "player1_distance": 0.21285712718963623,
@@ -33,7 +33,7 @@
             "player2_name": "",
             "player2_distance": 0.29692307114601135,
             "player2_ready": true,
-            "winner_id": "",
+            "winner_id": "795704936",
             "winner_name": "",
             "prize_paid": false,
             "created_at": "2026-12-14 10:05:00"
