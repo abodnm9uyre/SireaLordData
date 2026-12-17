@@ -81,7 +81,7 @@
             "player2_ready": true,
             "winner_id": "795704936",
             "winner_name": "عبد الرحيم",
-            "prize_paid": false,
+            "prize_paid": true,
             "created_at": "2026-12-17 09:53:46"
         }
     ]
