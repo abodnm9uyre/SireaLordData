@@ -102,7 +102,7 @@
             "player2_ready": true,
             "winner_id": "171444320",
             "winner_name": "طح",
-            "prize_paid": false,
+            "prize_paid": true,
             "created_at": "2026-12-17 09:57:54"
         }
     ]
