@@ -1,17 +1,3 @@
 {
-    "wheels": [
-        {
-            "wheel_id": "wheel_1797610115596",
-            "title": "b1",
-            "entry_fee": 1,
-            "currency": "usd",
-            "max_players": 25,
-            "status": "waiting",
-            "rules": "المركز الأول 10$🥇\n\nالمركز الثاني 5$🥈",
-            "prize_paid": false,
-            "winners": [],
-            "players": [],
-            "created_at": "2026-12-18 19:08:35"
-        }
-    ]
+    "wheels": []
 }
