@@ -1,3 +1,17 @@
 {
-    "wheels": []
+    "wheels": [
+        {
+            "wheel_id": "wheel_1797610358376",
+            "title": "عجلة ملوك دولار",
+            "entry_fee": 1,
+            "currency": "usd",
+            "max_players": 25,
+            "status": "waiting",
+            "rules": "المركز الأول 10$🥇\n\nالمركز الثاني 5$🥈",
+            "prize_paid": false,
+            "winners": [],
+            "players": [],
+            "created_at": "2026-12-18 19:12:38"
+        }
+    ]
 }
