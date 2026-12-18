@@ -6,10 +6,18 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 25,
-            "status": "waiting",
+            "status": "active",
             "rules": "عجلة ملوك دولار\n\nكل شخص يدخل بمبلغ 1$ ويتم ربح لاعبان اثنان بشكل تلقائي \n\nالمركز الأول 10$ 🥇\n\nالمركز الثاني 5$ 🥈",
             "prize_paid": false,
-            "winners": [],
+            "winners": [
+                {
+                    "rank": 1,
+                    "name": "عبد الرحيم",
+                    "phone": "سوريا +963 937315008",
+                    "prize": 1,
+                    "prize_currency": "usd"
+                }
+            ],
             "players": [
                 {
                     "name": "عبد الرحيم",
