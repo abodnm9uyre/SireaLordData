@@ -6,9 +6,9 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 25,
-            "status": "active",
+            "status": "finished",
             "rules": "عجلة ملوك دولار\n\nكل شخص يدخل بمبلغ 1$ ويتم ربح لاعبان اثنان بشكل تلقائي \n\nالمركز الأول 10$ 🥇\n\nالمركز الثاني 5$ 🥈",
-            "prize_paid": false,
+            "prize_paid": true,
             "winners": [
                 {
                     "rank": 1,
