@@ -107,7 +107,7 @@
     {
         "text": "1500 ل.س",
         "image_url": "",
-        "weight": 50,
+        "weight": 0,
         "type": "lira",
         "amount": 1500
     },
