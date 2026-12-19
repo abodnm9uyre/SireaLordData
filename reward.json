@@ -44,7 +44,7 @@
     {
         "text": "حظ أوفر",
         "image_url": "",
-        "weight": 70,
+        "weight": 0,
         "type": "none",
         "amount": 0
     },
