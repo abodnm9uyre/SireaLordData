@@ -65,7 +65,7 @@
     {
         "text": "5 $",
         "image_url": "",
-        "weight": 1,
+        "weight": 99,
         "type": "usd",
         "amount": 5
     },
