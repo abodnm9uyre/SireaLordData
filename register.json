@@ -677,5 +677,12 @@
         "prize_text": "5 $",
         "prize_type": "usd",
         "time": "2026-12-19 09:28:00"
+    },
+    {
+        "player_name": "عبد الرحيم محمد سليمان",
+        "player_phone": "سوريا +963 937315008",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-19 09:28:58"
     }
 ]
