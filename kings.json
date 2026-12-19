@@ -26,19 +26,6 @@
                 }
             ],
             "created_at": "2026-12-18 19:12:38"
-        },
-        {
-            "wheel_id": "wheel_1797610457744",
-            "title": "عجلة ملوك ل.س",
-            "entry_fee": 155,
-            "currency": "lira",
-            "max_players": 25,
-            "status": "waiting",
-            "rules": "المركز الأول 1500 ل.س🥇\n\nالمركز الثاني 1000 ل.س🥈",
-            "prize_paid": false,
-            "winners": [],
-            "players": [],
-            "created_at": "2026-12-18 19:14:17"
         }
     ]
 }
