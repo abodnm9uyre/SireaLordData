@@ -11,7 +11,8 @@
         "governorate": "إدلب",
         "coins": "8725",
         "liras": "845",
-        "usd": "86.0"
+        "usd": "86.0",
+        "deleted": true
     },
     {
         "id": "183910885",
