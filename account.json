@@ -13,5 +13,20 @@
         "coins_count": 50,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "170856441",
+        "name": "يحيى",
+        "phone": "سوريا +963 965442454",
+        "type": "سحب",
+        "transaction_id": "2dba2e74e1fdbcf64fe0d35313574d1c",
+        "amount": "1850",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-١٩ ١٢:٢٩:٥٦",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
