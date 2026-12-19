@@ -733,5 +733,12 @@
         "prize_text": "50 $",
         "prize_type": "usd",
         "time": "2026-12-19 09:50:01"
+    },
+    {
+        "player_name": "محمد جح ٨",
+        "player_phone": "سوريا +963 111111111",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-19 09:52:13"
     }
 ]
