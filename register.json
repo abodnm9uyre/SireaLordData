@@ -768,5 +768,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-19 12:15:08"
+    },
+    {
+        "player_name": "يحيى عثمان قيقوتي",
+        "player_phone": "سوريا +963 965442454",
+        "prize_text": "1500 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-19 12:25:34"
     }
 ]
