@@ -72,7 +72,7 @@
     {
         "text": "حظ أوفر",
         "image_url": "",
-        "weight": 60,
+        "weight": 0,
         "type": "none",
         "amount": 0
     },
