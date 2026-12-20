@@ -138,5 +138,19 @@
         "coins": "0",
         "liras": "150",
         "usd": 0
+    },
+    {
+        "id": "776993235",
+        "name": "علي",
+        "father": "سالم",
+        "lastname": "شحود",
+        "phone": "سوريا +963 0983852074",
+        "password": "12345qwert",
+        "security_code": "ذءؤرىةوزظد",
+        "gender": "ذكر",
+        "governorate": "حمص",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
