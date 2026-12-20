@@ -306,6 +306,27 @@
             "prize_paid": false,
             "created_at": "",
             "refunded": true
+        },
+        {
+            "match_id": "cgdd2",
+            "entry_fee": 300,
+            "currency": "lira",
+            "prize": 500,
+            "status": "waiting",
+            "player1_id": "",
+            "player1_name": "",
+            "player1_distance": -1,
+            "player1_position": -1,
+            "player1_ready": false,
+            "player2_id": "",
+            "player2_name": "",
+            "player2_distance": -1,
+            "player2_position": -1,
+            "player2_ready": false,
+            "winner_id": "",
+            "winner_name": "",
+            "prize_paid": false,
+            "created_at": "2026-12-20 21:09:19"
         }
     ]
 }
