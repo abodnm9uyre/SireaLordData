@@ -64,6 +64,27 @@
             "winner_name": "",
             "prize_paid": false,
             "created_at": "2026-12-20 14:51:27"
+        },
+        {
+            "match_id": "huy",
+            "entry_fee": 2,
+            "currency": "usd",
+            "prize": 3,
+            "status": "waiting",
+            "player1_id": "",
+            "player1_name": "",
+            "player1_distance": -1,
+            "player1_position": -1,
+            "player1_ready": false,
+            "player2_id": "",
+            "player2_name": "",
+            "player2_distance": -1,
+            "player2_position": -1,
+            "player2_ready": false,
+            "winner_id": "",
+            "winner_name": "",
+            "prize_paid": false,
+            "created_at": "2026-12-20 14:53:18"
         }
     ]
 }
