@@ -10,7 +10,7 @@
             "player1_name": "صهيب",
             "player1_distance": -1,
             "player1_position": -1,
-            "player1_ready": false,
+            "player1_ready": true,
             "player2_id": "",
             "player2_name": "",
             "player2_distance": -1,
@@ -20,7 +20,7 @@
             "winner_name": "",
             "prize_paid": false,
             "refunded": false,
-            "created_at": "2026-12-20 14:50:16"
+            "created_at": "2026-12-20 14:50:18"
         },
         {
             "match_id": "timing_2",
