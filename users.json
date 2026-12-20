@@ -51,8 +51,8 @@
         "security_code": "Sohaib.19191",
         "gender": "ذكر",
         "governorate": "إدلب",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "0",
+        "liras": "2000",
+        "usd": "50"
     }
 ]
