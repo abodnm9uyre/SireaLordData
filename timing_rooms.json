@@ -207,7 +207,7 @@
             "player1_name": "صهيب",
             "player1_distance": -1,
             "player1_position": -1,
-            "player1_ready": false,
+            "player1_ready": true,
             "player2_id": "",
             "player2_name": "",
             "player2_distance": -1,
@@ -216,7 +216,7 @@
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
-            "created_at": "2026-12-20 15:04:01",
+            "created_at": "2026-12-20 15:04:03",
             "refunded": false
         }
     ]
