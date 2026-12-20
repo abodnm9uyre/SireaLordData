@@ -82,5 +82,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "506479767",
+        "name": "مصطفى",
+        "father": "لي حواك",
+        "lastname": "الحوالي",
+        "phone": "سوريا +963 069486766",
+        "password": "0987654321",
+        "security_code": "1234567890",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
