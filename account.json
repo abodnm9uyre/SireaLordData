@@ -43,5 +43,20 @@
         "coins_count": 50,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "620525560",
+        "name": "غازي",
+        "phone": "سوريا +963 951275109",
+        "type": "إيداع",
+        "transaction_id": "688932183",
+        "amount": "150",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "2026-12-20 20:51:10",
+        "deposit_type": "money",
+        "coins_count": 0,
+        "tokens_added": false,
+        "seen_by_user": false
     }
 ]
