@@ -237,7 +237,7 @@
             "player2_ready": true,
             "winner_id": "229602374",
             "winner_name": "محمد",
-            "prize_paid": false,
+            "prize_paid": true,
             "created_at": "2026-12-20 15:05:02",
             "refunded": false
         }
