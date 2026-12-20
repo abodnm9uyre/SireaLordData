@@ -87,6 +87,28 @@
             "prize_paid": false,
             "refunded": false,
             "created_at": "2026-12-20 21:08:24"
+        },
+        {
+            "match_id": "bhg6",
+            "entry_fee": 150,
+            "currency": "lira",
+            "prize": 250,
+            "status": "waiting",
+            "player1_id": "",
+            "player1_name": "",
+            "player1_progress": 0,
+            "player1_finish_time": -1,
+            "player1_ready": false,
+            "player2_id": "",
+            "player2_name": "",
+            "player2_progress": 0,
+            "player2_finish_time": -1,
+            "player2_ready": false,
+            "winner_id": "",
+            "winner_name": "",
+            "prize_paid": false,
+            "refunded": false,
+            "created_at": "2026-12-20 21:10:08"
         }
     ]
 }
