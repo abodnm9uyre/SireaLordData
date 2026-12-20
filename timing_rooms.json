@@ -128,7 +128,7 @@
             "player2_ready": true,
             "winner_id": "123787618",
             "winner_name": "صهيب",
-            "prize_paid": false,
+            "prize_paid": true,
             "created_at": "2026-12-20 14:56:21",
             "refunded": false
         },
