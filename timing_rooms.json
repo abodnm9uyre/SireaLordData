@@ -269,8 +269,8 @@
             "currency": "usd",
             "prize": 10,
             "status": "waiting",
-            "player1_id": "",
-            "player1_name": "محمد",
+            "player1_id": "123787618",
+            "player1_name": "صهيب",
             "player1_distance": -1,
             "player1_position": -1,
             "player1_ready": false,
@@ -282,8 +282,8 @@
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
-            "created_at": "",
-            "refunded": true
+            "created_at": "2026-12-20 15:08:06",
+            "refunded": false
         }
     ]
 }
