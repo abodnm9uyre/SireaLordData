@@ -32,7 +32,7 @@
             "player1_name": "صهيب",
             "player1_progress": 1,
             "player1_finish_time": -1,
-            "player1_ready": true,
+            "player1_ready": false,
             "player2_id": "229602374",
             "player2_name": "محمد",
             "player2_progress": 1,
