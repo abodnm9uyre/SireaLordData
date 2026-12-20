@@ -96,5 +96,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "373455151",
+        "name": "عبد",
+        "father": "خالد",
+        "lastname": "سطوف",
+        "phone": "سوريا +963 992025113",
+        "password": "Abodi123@@@",
+        "security_code": "Abodi123@@@",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
