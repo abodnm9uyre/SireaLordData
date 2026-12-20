@@ -153,5 +153,19 @@
         "liras": 0,
         "usd": 0,
         "deleted": true
+    },
+    {
+        "id": "318108147",
+        "name": "عادل",
+        "father": "هشام",
+        "lastname": "عادل",
+        "phone": "سوريا +963 961234567",
+        "password": "1w2w3e4r",
+        "security_code": "1qa2ws3ed4rf",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
