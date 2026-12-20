@@ -12,6 +12,19 @@
             "winners": [],
             "players": [],
             "created_at": "2026-12-20 21:19:15"
+        },
+        {
+            "wheel_id": "wheel_1797790830132",
+            "title": "عجلة ملوك دولار",
+            "entry_fee": 1,
+            "currency": "usd",
+            "max_players": 10,
+            "status": "waiting",
+            "rules": "تعليمات المسابقة \n\nعند دخول سوف يتم خصم المبلغ وتنتظر حتى يكتمل العدد\n\nالجوائز \n\nالمركز الأول 5 $ 🥇\n\nالمركز الثاني 3 $ 🥈\n\nالمركز الثالث 1 $ 🥉",
+            "prize_paid": false,
+            "winners": [],
+            "players": [],
+            "created_at": "2026-12-20 21:20:30"
         }
     ]
 }
