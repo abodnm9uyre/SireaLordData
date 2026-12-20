@@ -68,5 +68,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "282298293",
+        "name": "asem",
+        "father": "sanad",
+        "lastname": "salam",
+        "phone": "سوريا +963 563538092",
+        "password": "4351442*",
+        "security_code": "12as",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
