@@ -475,5 +475,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "931287122",
+        "name": "مخلص",
+        "father": "مفيد",
+        "lastname": "السح",
+        "phone": "سوريا +963 964863671",
+        "password": "M#3D45Gh",
+        "security_code": "123456789012",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
