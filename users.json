@@ -223,5 +223,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "729140783",
+        "name": "صالح",
+        "father": "عثمان",
+        "lastname": "العبداللة",
+        "phone": "سوريا +963 983983041",
+        "password": "salh983983",
+        "security_code": "salh12345678",
+        "gender": "ذكر",
+        "governorate": "الحسكة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
