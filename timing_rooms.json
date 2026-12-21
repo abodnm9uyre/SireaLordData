@@ -338,7 +338,7 @@
             "player1_name": "يحيى",
             "player1_distance": -1,
             "player1_position": -1,
-            "player1_ready": false,
+            "player1_ready": true,
             "player2_id": "",
             "player2_name": "",
             "player2_distance": -1,
@@ -347,7 +347,7 @@
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
-            "created_at": "2026-12-21 18:42:14",
+            "created_at": "2026-12-21 18:42:20",
             "refunded": false
         }
     ]
