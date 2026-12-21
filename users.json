@@ -251,5 +251,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "974526641",
+        "name": "محمد",
+        "father": "أيمن",
+        "lastname": "كريشاتي",
+        "phone": "سوريا +963 962291231",
+        "password": "tiger777@@@",
+        "security_code": "arfanking7",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
