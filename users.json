@@ -444,9 +444,9 @@
         "security_code": "aw2dr1234567",
         "gender": "ذكر",
         "governorate": "درعا",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "50",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "319995125",
