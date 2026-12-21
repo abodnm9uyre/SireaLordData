@@ -335,5 +335,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "750345620",
+        "name": "علي",
+        "father": "محمد",
+        "lastname": "جاسري",
+        "phone": "سوريا +963 0980386321",
+        "password": "mmnnbbvvccxxzz",
+        "security_code": "mmnnbbvvccxx",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
