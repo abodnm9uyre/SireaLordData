@@ -573,5 +573,19 @@
         "coins": 0,
         "liras": "5",
         "usd": 0
+    },
+    {
+        "id": "616854198",
+        "name": "مجد",
+        "father": "علي",
+        "lastname": "درباس",
+        "phone": "سوريا +963 0995025848",
+        "password": "مجد725433",
+        "security_code": "199519951995",
+        "gender": "ذكر",
+        "governorate": "اللاذقية",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
