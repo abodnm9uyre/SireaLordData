@@ -192,9 +192,9 @@
         "security_code": "zxcvbnmzxcvb",
         "gender": "ذكر",
         "governorate": "حلب",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "50",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "125097429",
