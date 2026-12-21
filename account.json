@@ -52,7 +52,7 @@
         "transaction_id": "692374065",
         "amount": "3",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢١ ٢٣:٢٥:٢٩",
         "deposit_type": "money",
         "coins_count": 0,
