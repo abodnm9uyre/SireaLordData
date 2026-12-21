@@ -321,5 +321,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "871254839",
+        "name": "Nadim",
+        "father": "Wafa",
+        "lastname": "Kappany",
+        "phone": "سوريا +963 940725446",
+        "password": "0940725446nadim",
+        "security_code": "Nadimkappany",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
