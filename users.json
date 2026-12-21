@@ -556,7 +556,7 @@
         "security_code": "hamodeafren5",
         "gender": "ذكر",
         "governorate": "حلب",
-        "coins": 0,
+        "coins": "50",
         "liras": 0,
         "usd": 0
     }
