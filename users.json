@@ -363,5 +363,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "775665120",
+        "name": "ياسين",
+        "father": "سليمان",
+        "lastname": "مفضي",
+        "phone": "سوريا +963 993671489",
+        "password": "19881988",
+        "security_code": "qwerty123456",
+        "gender": "ذكر",
+        "governorate": "الرقة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
