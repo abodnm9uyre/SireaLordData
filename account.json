@@ -67,7 +67,7 @@
         "transaction_id": "689350087",
         "amount": "2.00",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢١ ٠١:٢٢:٤٣",
         "deposit_type": "token",
         "coins_count": 50,
