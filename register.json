@@ -957,5 +957,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-21 03:29:31"
+    },
+    {
+        "player_name": "صالح",
+        "player_phone": "سوريا +963 983983041",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2026-12-21 12:26:15"
     }
 ]
