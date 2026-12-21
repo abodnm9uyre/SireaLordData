@@ -279,5 +279,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "345189303",
+        "name": "محمد",
+        "father": "موسى",
+        "lastname": "الناصر",
+        "phone": "سوريا +963 0935349401",
+        "password": "mohmadal",
+        "security_code": "mohmadal1235",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
