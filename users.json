@@ -237,5 +237,19 @@
         "coins": "0",
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "968148126",
+        "name": "مهند",
+        "father": "عثمان",
+        "lastname": "العبدالاه",
+        "phone": "سوريا +963 997125004",
+        "password": "sa123456",
+        "security_code": "sa123456789",
+        "gender": "ذكر",
+        "governorate": "الحسكة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
