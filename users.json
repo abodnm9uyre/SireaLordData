@@ -1064,5 +1064,19 @@
         "coins": "0",
         "liras": "150",
         "usd": "0"
+    },
+    {
+        "id": "959582659",
+        "name": "حسين",
+        "father": "خالد",
+        "lastname": "العلوش",
+        "phone": "سوريا +963 988458682",
+        "password": "0988458682",
+        "security_code": "0988458682",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
