@@ -615,5 +615,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "232591436",
+        "name": "جرجي",
+        "father": "ستالين",
+        "lastname": "شليل",
+        "phone": "سوريا +963 0936074859",
+        "password": "ggee0000",
+        "security_code": "georgesh0000",
+        "gender": "ذكر",
+        "governorate": "حمص",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
