@@ -19,10 +19,10 @@
         },
         {
             "id": "pack_3",
-            "coins": 250,
+            "coins": 500,
             "price": 1600,
             "usd_price": 10.34,
-            "label": "الأكثر مبيعاً",
+            "label": "مضاعف 50%",
             "available": true
         },
         {
