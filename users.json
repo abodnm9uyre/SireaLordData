@@ -921,8 +921,8 @@
         "security_code": "30217",
         "gender": "ذكر",
         "governorate": "إدلب",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
