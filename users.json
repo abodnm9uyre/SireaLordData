@@ -910,5 +910,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "982811388",
+        "name": "عبد اللطيف",
+        "father": "يوسف",
+        "lastname": "مغلاج",
+        "phone": "سوريا +963 0984052645",
+        "password": "Abdu30217",
+        "security_code": "30217",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
