@@ -854,5 +854,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "734846336",
+        "name": "عمار",
+        "father": "محمد",
+        "lastname": "رجب",
+        "phone": "سوريا +963 0984135822",
+        "password": "0137703884",
+        "security_code": "0987654321",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
