@@ -86,7 +86,7 @@
     {
         "text": "3 $",
         "image_url": "",
-        "weight": 5,
+        "weight": 1,
         "type": "usd",
         "amount": 3
     },
