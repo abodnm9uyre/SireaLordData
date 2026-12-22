@@ -1106,5 +1106,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "807117446",
+        "name": "صهيب",
+        "father": "علي",
+        "lastname": "كرزون",
+        "phone": "سوريا +963 995461710",
+        "password": "sohayeb10",
+        "security_code": "589118071234",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
