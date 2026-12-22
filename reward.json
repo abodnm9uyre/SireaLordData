@@ -119,18 +119,18 @@
         "amount": 15000
     },
     {
-        "text": "8000 ل.س",
-        "image_url": "",
-        "weight": 0,
-        "type": "lira",
-        "amount": 8000
-    },
-    {
         "text": "1 $",
         "image_url": "",
         "weight": 40,
         "type": "usd",
         "amount": 1
+    },
+    {
+        "text": "8000 ل.س",
+        "image_url": "",
+        "weight": 0,
+        "type": "lira",
+        "amount": 8000
     },
     {
         "text": "5000 ل.س",
