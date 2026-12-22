@@ -98,18 +98,18 @@
         "amount": 2
     },
     {
-        "text": "1 $",
-        "image_url": "",
-        "weight": 40,
-        "type": "usd",
-        "amount": 1
-    },
-    {
         "text": "10 $",
         "image_url": "",
         "weight": 0,
         "type": "usd",
         "amount": 10
+    },
+    {
+        "text": "1 $",
+        "image_url": "",
+        "weight": 40,
+        "type": "usd",
+        "amount": 1
     },
     {
         "text": "حظ أوفر",
