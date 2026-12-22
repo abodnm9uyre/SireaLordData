@@ -966,5 +966,19 @@
         "coins": "0",
         "liras": "50",
         "usd": 0
+    },
+    {
+        "id": "752930161",
+        "name": "فادي",
+        "father": "علام",
+        "lastname": "الشامي",
+        "phone": "سوريا +963 0994554010",
+        "password": "f1851997",
+        "security_code": "f1851997",
+        "gender": "ذكر",
+        "governorate": "طرطوس",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
