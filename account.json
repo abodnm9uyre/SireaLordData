@@ -52,7 +52,7 @@
         "transaction_id": "733408237",
         "amount": "100",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢١ ١٤:٤٩:١٨",
         "deposit_type": "money",
         "coins_count": 0,
