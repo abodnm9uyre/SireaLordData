@@ -1146,9 +1146,9 @@
         "security_code": "1511997",
         "gender": "ذكر",
         "governorate": "ريف دمشق",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "474994853",
