@@ -963,7 +963,7 @@
         "security_code": "12345609876",
         "gender": "أنثى",
         "governorate": "حمص",
-        "coins": 0,
+        "coins": "10",
         "liras": 0,
         "usd": 0
     }
