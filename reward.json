@@ -77,18 +77,18 @@
         "amount": 50
     },
     {
-        "text": "5 $",
-        "image_url": "",
-        "weight": 0,
-        "type": "usd",
-        "amount": 5
-    },
-    {
         "text": "10 $",
         "image_url": "",
         "weight": 0,
         "type": "usd",
         "amount": 10
+    },
+    {
+        "text": "5 $",
+        "image_url": "",
+        "weight": 0,
+        "type": "usd",
+        "amount": 5
     },
     {
         "text": "3 $",
