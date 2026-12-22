@@ -977,8 +977,8 @@
         "security_code": "f1851997",
         "gender": "ذكر",
         "governorate": "طرطوس",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
