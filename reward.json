@@ -56,18 +56,18 @@
         "amount": 100
     },
     {
-        "text": "50 $",
-        "image_url": "",
-        "weight": 0,
-        "type": "usd",
-        "amount": 50
-    },
-    {
         "text": "عجلة نارية جبلية 2024",
         "image_url": "https:\/\/cityupload.io\/2026\/12\/٢٠٢٦١٢٢٢-١٢٢٤٥٦.png",
         "weight": 0,
         "type": "token",
         "amount": 0
+    },
+    {
+        "text": "50 $",
+        "image_url": "",
+        "weight": 0,
+        "type": "usd",
+        "amount": 50
     },
     {
         "text": "5 $",
