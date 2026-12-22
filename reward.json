@@ -70,18 +70,18 @@
         "amount": 50
     },
     {
-        "text": "5 $",
-        "image_url": "",
-        "weight": 1,
-        "type": "usd",
-        "amount": 5
-    },
-    {
         "text": "500 $",
         "image_url": "",
         "weight": 0,
         "type": "usd",
         "amount": 500
+    },
+    {
+        "text": "5 $",
+        "image_url": "",
+        "weight": 1,
+        "type": "usd",
+        "amount": 5
     },
     {
         "text": "حظ أوفر",
