@@ -67,7 +67,7 @@
         "transaction_id": "985555555",
         "amount": "300",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٢ ٢٠:٣٢:٤١",
         "deposit_type": "token",
         "coins_count": 100,
