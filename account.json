@@ -147,6 +147,6 @@
         "deposit_type": "token",
         "coins_count": 100,
         "tokens_added": false,
-        "seen_by_user": false
+        "seen_by_user": true
     }
 ]
