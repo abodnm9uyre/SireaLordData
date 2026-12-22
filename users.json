@@ -403,8 +403,8 @@
         "gender": "ذكر",
         "governorate": "إدلب",
         "coins": "0",
-        "liras": "300",
-        "usd": 0
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "288041509",
