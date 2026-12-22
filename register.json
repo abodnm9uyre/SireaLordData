@@ -2385,5 +2385,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-23 00:21:26"
+    },
+    {
+        "player_name": "شادي ايمن البقاعي",
+        "player_phone": "سوريا +963 992141899",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2026-12-23 00:29:49"
     }
 ]
