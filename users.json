@@ -1174,8 +1174,8 @@
         "security_code": "HSENGALMDGMD",
         "gender": "ذكر",
         "governorate": "الرقة",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
