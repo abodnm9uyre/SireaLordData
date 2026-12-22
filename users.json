@@ -767,8 +767,8 @@
         "security_code": "1234567890",
         "gender": "أنثى",
         "governorate": "إدلب",
-        "coins": "0",
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
