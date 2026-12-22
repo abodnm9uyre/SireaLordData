@@ -896,5 +896,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "389983483",
+        "name": "شادي",
+        "father": "ايمن",
+        "lastname": "البقاعي",
+        "phone": "سوريا +963 992141899",
+        "password": "shade9999",
+        "security_code": "shady 999999",
+        "gender": "ذكر",
+        "governorate": "درعا",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
