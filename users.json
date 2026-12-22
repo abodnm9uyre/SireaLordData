@@ -907,9 +907,9 @@
         "security_code": "shady 999999",
         "gender": "ذكر",
         "governorate": "درعا",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "982811388",
