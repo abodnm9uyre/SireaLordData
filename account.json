@@ -88,5 +88,20 @@
         "coins_count": 0,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "380646493",
+        "name": "عيسى",
+        "phone": "سوريا +963 996646728",
+        "type": "إيداع",
+        "transaction_id": "695443070",
+        "amount": "300",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٢ ٢١:٤٩:٥٤",
+        "deposit_type": "money",
+        "coins_count": 0,
+        "tokens_added": false,
+        "seen_by_user": false
     }
 ]
