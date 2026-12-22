@@ -1177,5 +1177,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "259831132",
+        "name": "زيد",
+        "father": "محمد",
+        "lastname": "الخالد",
+        "phone": "سوريا +963 981402510",
+        "password": "zydalkhaled",
+        "security_code": "zydalkhaled1",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
