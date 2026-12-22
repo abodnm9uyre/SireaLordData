@@ -177,7 +177,7 @@
     {
         "text": "1 $",
         "image_url": "",
-        "weight": 5,
+        "weight": 40,
         "type": "usd",
         "amount": 1
     }
