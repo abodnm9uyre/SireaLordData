@@ -154,18 +154,18 @@
         "amount": 150
     },
     {
-        "text": "100 ل.س",
-        "image_url": "",
-        "weight": 50,
-        "type": "lira",
-        "amount": 100
-    },
-    {
         "text": "2 $",
         "image_url": "",
         "weight": 2,
         "type": "usd",
         "amount": 2
+    },
+    {
+        "text": "100 ل.س",
+        "image_url": "",
+        "weight": 50,
+        "type": "lira",
+        "amount": 100
     },
     {
         "text": "50 ل.س",
