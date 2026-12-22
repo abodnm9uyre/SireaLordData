@@ -1160,8 +1160,8 @@
         "security_code": "qwertyuiop",
         "gender": "أنثى",
         "governorate": "ريف دمشق",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
