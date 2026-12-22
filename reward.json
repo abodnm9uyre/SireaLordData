@@ -126,18 +126,18 @@
         "amount": 5000
     },
     {
-        "text": "حظ أوفر",
-        "image_url": "",
-        "weight": 80,
-        "type": "none",
-        "amount": 0
-    },
-    {
         "text": "2 $",
         "image_url": "",
         "weight": 2,
         "type": "usd",
         "amount": 2
+    },
+    {
+        "text": "حظ أوفر",
+        "image_url": "",
+        "weight": 80,
+        "type": "none",
+        "amount": 0
     },
     {
         "text": "1500 ل.س",
