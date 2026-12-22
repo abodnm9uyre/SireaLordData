@@ -97,7 +97,7 @@
         "transaction_id": "695443070",
         "amount": "300",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٢ ٢١:٤٩:٥٤",
         "deposit_type": "money",
         "coins_count": 0,
