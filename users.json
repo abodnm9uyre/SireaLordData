@@ -1188,9 +1188,9 @@
         "security_code": "zydalkhaled1",
         "gender": "ذكر",
         "governorate": "حماة",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "249848735",
