@@ -713,5 +713,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "136281587",
+        "name": "علي",
+        "father": "مدلول",
+        "lastname": "العواد",
+        "phone": "سوريا +963 0984 733 991",
+        "password": "ali505ali",
+        "security_code": "ail505ail",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
