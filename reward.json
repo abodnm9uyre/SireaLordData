@@ -84,18 +84,18 @@
         "amount": 15000
     },
     {
-        "text": "8000 ل.س",
-        "image_url": "",
-        "weight": 0,
-        "type": "lira",
-        "amount": 8000
-    },
-    {
         "text": "عجلة نارية جبلية 2024",
         "image_url": "https:\/\/cityupload.io\/2026\/12\/٢٠٢٦١٢٢٢-١٢٢٤٥٦.png",
         "weight": 0,
         "type": "token",
         "amount": 0
+    },
+    {
+        "text": "8000 ل.س",
+        "image_url": "",
+        "weight": 0,
+        "type": "lira",
+        "amount": 8000
     },
     {
         "text": "5000 ل.س",
