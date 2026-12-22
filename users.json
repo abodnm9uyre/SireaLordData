@@ -865,9 +865,9 @@
         "security_code": "0987654321",
         "gender": "ذكر",
         "governorate": "حماة",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "150550205",
