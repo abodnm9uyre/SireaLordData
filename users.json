@@ -724,8 +724,8 @@
         "security_code": "ail505ail",
         "gender": "ذكر",
         "governorate": "دير الزور",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
