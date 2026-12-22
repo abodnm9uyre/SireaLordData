@@ -643,5 +643,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "621196995",
+        "name": "سامي",
+        "father": "احمد",
+        "lastname": "العيسى",
+        "phone": "سوريا +963 982743661",
+        "password": "Sami@0982743661",
+        "security_code": "999900007777",
+        "gender": "ذكر",
+        "governorate": "حمص",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
