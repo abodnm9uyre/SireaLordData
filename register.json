@@ -1741,5 +1741,12 @@
         "prize_text": "5",
         "prize_type": "token",
         "time": "2026-12-22 15:04:04"
+    },
+    {
+        "player_name": "لجين",
+        "player_phone": "سوريا +963 +963 968 204 664",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-22 15:04:18"
     }
 ]
