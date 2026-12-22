@@ -112,18 +112,18 @@
         "amount": 8000
     },
     {
-        "text": "5000 ل.س",
-        "image_url": "",
-        "weight": 0,
-        "type": "lira",
-        "amount": 5000
-    },
-    {
         "text": "3 $",
         "image_url": "",
         "weight": 5,
         "type": "usd",
         "amount": 3
+    },
+    {
+        "text": "5000 ل.س",
+        "image_url": "",
+        "weight": 0,
+        "type": "lira",
+        "amount": 5000
     },
     {
         "text": "حظ أوفر",
