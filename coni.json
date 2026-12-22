@@ -11,10 +11,10 @@
         },
         {
             "id": "pack_2",
-            "coins": 120,
+            "coins": 200,
             "price": 550,
             "usd_price": 4,
-            "label": "عرض خصم 5%",
+            "label": "مضاعف 50%",
             "available": true
         },
         {
