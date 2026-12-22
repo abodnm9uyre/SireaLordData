@@ -2084,5 +2084,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-22 21:27:10"
+    },
+    {
+        "player_name": "عبدالله عبدالقادر حيدر",
+        "player_phone": "سوريا +963 0996704435",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-22 21:28:21"
     }
 ]
