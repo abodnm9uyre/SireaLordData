@@ -685,5 +685,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "219130724",
+        "name": "علي",
+        "father": "عمر",
+        "lastname": "العواد",
+        "phone": "سوريا +963 0981053412",
+        "password": "ail505ail",
+        "security_code": "505ail",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
