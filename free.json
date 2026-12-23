@@ -40,5 +40,12 @@
         "weight": 1,
         "type": "lira",
         "amount": 100
+    },
+    {
+        "text": "50ل.س",
+        "image_url": "",
+        "weight": 5,
+        "type": "lira",
+        "amount": 50
     }
 ]
