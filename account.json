@@ -238,5 +238,20 @@
         "coins_count": 0,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "402075716",
+        "name": "حسين",
+        "phone": "سوريا +963 932835959",
+        "type": "سحب",
+        "transaction_id": "857544b9c2f00f134166619ac4d7bf62",
+        "amount": "6",
+        "currency": "دولار",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٣ ٢١:٤٩:٠٤",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
