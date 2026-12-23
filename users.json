@@ -1317,5 +1317,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "930485235",
+        "name": "عبدالرحمن",
+        "father": "عبدالرزاق",
+        "lastname": "النجار",
+        "phone": "سوريا +963 942349380",
+        "password": "123aaa321",
+        "security_code": "abdonajar091",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
