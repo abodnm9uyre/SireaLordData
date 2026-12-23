@@ -326,7 +326,7 @@
             "player2_ready": true,
             "winner_id": "170856441",
             "winner_name": "يحيى",
-            "prize_paid": false,
+            "prize_paid": true,
             "created_at": "2026-12-23 22:04:41",
             "refunded": false
         },
