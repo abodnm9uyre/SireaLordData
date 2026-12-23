@@ -6,9 +6,9 @@
             "entry_fee": 150,
             "currency": "lira",
             "max_players": 10,
-            "status": "active",
+            "status": "finished",
             "rules": "تعليمات المسابقة \n\nعند دخول سوف يتم خصم المبلغ وتنتظر حتى يكتمل العدد\n\nالجوائز \n\nالمركز الأول 700 ل.س 🥇\n\nالمركز الثاني 300 ل.س 🥈\n\nالمركز الثالث 150 ل.س 🥉",
-            "prize_paid": false,
+            "prize_paid": true,
             "winners": [
                 {
                     "rank": 1,
