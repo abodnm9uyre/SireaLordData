@@ -1398,8 +1398,8 @@
         "security_code": "ABNMALDER000",
         "gender": "أنثى",
         "governorate": "دير الزور",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
