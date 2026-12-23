@@ -54,5 +54,12 @@
         "weight": 0,
         "type": "usd",
         "amount": 5
+    },
+    {
+        "text": "3 $",
+        "image_url": "",
+        "weight": 0,
+        "type": "usd",
+        "amount": 3
     }
 ]
