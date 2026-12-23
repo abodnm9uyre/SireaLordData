@@ -1471,5 +1471,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "885534433",
+        "name": "اسمر",
+        "father": "احمد",
+        "lastname": "محمد",
+        "phone": "سوريا +963 984864043",
+        "password": "112345@@@",
+        "security_code": "ALASMAR12345",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
