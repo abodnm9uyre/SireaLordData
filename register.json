@@ -3183,5 +3183,12 @@
         "prize_text": "20",
         "prize_type": "token",
         "time": "2026-12-23 19:18:44"
+    },
+    {
+        "player_name": "زهرة",
+        "player_phone": "سوريا +963 943391792",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-23 19:38:39"
     }
 ]
