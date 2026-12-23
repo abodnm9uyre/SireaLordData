@@ -75,5 +75,12 @@
         "weight": 5,
         "type": "usd",
         "amount": 1
+    },
+    {
+        "text": "حظ أوفر",
+        "image_url": "",
+        "weight": 60,
+        "type": "none",
+        "amount": 0
     }
 ]
