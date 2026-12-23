@@ -6,10 +6,32 @@
             "entry_fee": 150,
             "currency": "lira",
             "max_players": 10,
-            "status": "full",
+            "status": "active",
             "rules": "تعليمات المسابقة \n\nعند دخول سوف يتم خصم المبلغ وتنتظر حتى يكتمل العدد\n\nالجوائز \n\nالمركز الأول 700 ل.س 🥇\n\nالمركز الثاني 300 ل.س 🥈\n\nالمركز الثالث 150 ل.س 🥉",
             "prize_paid": false,
-            "winners": [],
+            "winners": [
+                {
+                    "rank": 1,
+                    "name": "اسامة",
+                    "phone": "سوريا +963 333333333",
+                    "prize": 700,
+                    "prize_currency": "lira"
+                },
+                {
+                    "rank": 2,
+                    "name": "حيدر",
+                    "phone": "سوريا +963 0981842449",
+                    "prize": 300,
+                    "prize_currency": "lira"
+                },
+                {
+                    "rank": 3,
+                    "name": "Hasn",
+                    "phone": "سوريا +963 980148182",
+                    "prize": 150,
+                    "prize_currency": "lira"
+                }
+            ],
             "players": [
                 {
                     "name": "محمد",
