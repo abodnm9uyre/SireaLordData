@@ -1384,8 +1384,8 @@
         "security_code": "099814429666",
         "gender": "أنثى",
         "governorate": "دير الزور",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
