@@ -5,5 +5,12 @@
         "weight": 25,
         "type": "token",
         "amount": 10
+    },
+    {
+        "text": "5 توكين",
+        "image_url": "",
+        "weight": 30,
+        "type": "token",
+        "amount": 5
     }
 ]
