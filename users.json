@@ -1387,5 +1387,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "595091236",
+        "name": "فاطمة حسن الكمش",
+        "father": "حسن",
+        "lastname": "الكمش",
+        "phone": "سوريا +963 954582497",
+        "password": "ABNMALDER",
+        "security_code": "ABNMALDER000",
+        "gender": "أنثى",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
