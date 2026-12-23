@@ -1426,8 +1426,8 @@
         "security_code": "123456789sad",
         "gender": "ذكر",
         "governorate": "حلب",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     }
 ]
