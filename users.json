@@ -1261,5 +1261,19 @@
         "coins": "0",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "700575056",
+        "name": "علوش",
+        "father": "عمر",
+        "lastname": "محمد",
+        "phone": "سوريا +963 0981215026",
+        "password": "ail505ail",
+        "security_code": "A505",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
