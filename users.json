@@ -1415,5 +1415,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "648021138",
+        "name": "مجمد",
+        "father": "احمد",
+        "lastname": "العلي",
+        "phone": "سوريا +963 951326859",
+        "password": "salhsalh4567",
+        "security_code": "123456789sad",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
