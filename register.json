@@ -2812,5 +2812,12 @@
         "prize_text": "1 $",
         "prize_type": "usd",
         "time": "2026-12-23 13:02:22"
+    },
+    {
+        "player_name": "علي محمد العواد",
+        "player_phone": "سوريا +963 0938115349",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-23 13:10:12"
     }
 ]
