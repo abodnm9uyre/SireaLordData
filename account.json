@@ -178,5 +178,20 @@
         "coins_count": 100,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "750345620",
+        "name": "علي",
+        "phone": "سوريا +963 0980386321",
+        "type": "إيداع",
+        "transaction_id": "697865278",
+        "amount": "200",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "2026-12-23 18:04:13",
+        "deposit_type": "money",
+        "coins_count": 0,
+        "tokens_added": false,
+        "seen_by_user": false
     }
 ]
