@@ -3,10 +3,10 @@
     "packages": [
         {
             "id": "pack_1",
-            "coins": 100,
+            "coins": 50,
             "price": 300,
             "usd_price": 2,
-            "label": "مضاعف 50%",
+            "label": "الأكثر مبيعا",
             "available": true
         },
         {
