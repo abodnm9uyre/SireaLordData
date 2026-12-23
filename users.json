@@ -1412,9 +1412,9 @@
         "security_code": "١٢٣٤٥٦٧٨٩as",
         "gender": "أنثى",
         "governorate": "حلب",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "648021138",
