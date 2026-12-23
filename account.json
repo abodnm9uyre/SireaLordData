@@ -187,7 +187,7 @@
         "transaction_id": "697865278",
         "amount": "200",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "2026-12-23 18:04:13",
         "deposit_type": "money",
         "coins_count": 0,
