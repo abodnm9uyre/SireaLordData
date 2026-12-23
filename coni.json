@@ -11,10 +11,10 @@
         },
         {
             "id": "pack_2",
-            "coins": 240,
-            "price": 550,
+            "coins": 120,
+            "price": 600,
             "usd_price": 4,
-            "label": "مضاعف 50%",
+            "label": "موصى به",
             "available": true
         },
         {
