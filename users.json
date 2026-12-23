@@ -1303,5 +1303,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "281011889",
+        "name": "Hasn",
+        "father": "haisam",
+        "lastname": "Aldaher",
+        "phone": "سوريا +963 980148182",
+        "password": "Hasn123@#$",
+        "security_code": "Hasn12345678",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
