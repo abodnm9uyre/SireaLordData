@@ -3442,5 +3442,12 @@
         "prize_text": "300 ل.س",
         "prize_type": "lira",
         "time": "2026-12-23 22:06:48"
+    },
+    {
+        "player_name": "مها",
+        "player_phone": "سوريا +963 983186037",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-23 22:08:16"
     }
 ]
