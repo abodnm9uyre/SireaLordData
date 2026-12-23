@@ -992,7 +992,7 @@
         "gender": "ذكر",
         "governorate": "دمشق",
         "coins": "10",
-        "liras": "150",
+        "liras": "450",
         "usd": "0"
     },
     {
@@ -1048,7 +1048,7 @@
         "gender": "ذكر",
         "governorate": "طرطوس",
         "coins": "10",
-        "liras": "0",
+        "liras": "700",
         "usd": "0"
     },
     {
@@ -1315,7 +1315,7 @@
         "gender": "ذكر",
         "governorate": "إدلب",
         "coins": "0",
-        "liras": "50",
+        "liras": "200",
         "usd": "0.0"
     },
     {
