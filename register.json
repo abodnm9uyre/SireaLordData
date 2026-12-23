@@ -2588,5 +2588,12 @@
         "prize_text": "5",
         "prize_type": "token",
         "time": "2026-12-23 10:06:59"
+    },
+    {
+        "player_name": "صهيب علي كرزون",
+        "player_phone": "سوريا +963 995461710",
+        "prize_text": "100 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-23 10:07:14"
     }
 ]
