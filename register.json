@@ -2910,5 +2910,12 @@
         "prize_text": "50 ل.س",
         "prize_type": "lira",
         "time": "2026-12-23 14:05:32"
+    },
+    {
+        "player_name": "ايهم عروق خالد غصون طلي",
+        "player_phone": "سوريا +963 994191225",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-23 14:06:35"
     }
 ]
