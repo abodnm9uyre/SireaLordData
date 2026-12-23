@@ -1275,5 +1275,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "833476660",
+        "name": "tarek",
+        "father": "hussain",
+        "lastname": "sabbagh",
+        "phone": "سوريا +963 0935288651",
+        "password": "zxc@123456",
+        "security_code": "tareksabbagh",
+        "gender": "ذكر",
+        "governorate": "ريف دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
