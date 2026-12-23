@@ -2784,5 +2784,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-23 12:58:58"
+    },
+    {
+        "player_name": "يحيى",
+        "player_phone": "سوريا +963 965442454",
+        "prize_text": "1 $",
+        "prize_type": "usd",
+        "time": "2026-12-23 12:59:14"
     }
 ]
