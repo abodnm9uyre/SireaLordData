@@ -1286,9 +1286,9 @@
         "security_code": "tareksabbagh",
         "gender": "ذكر",
         "governorate": "ريف دمشق",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "10",
+        "liras": "0",
+        "usd": "0"
     },
     {
         "id": "986371278",
