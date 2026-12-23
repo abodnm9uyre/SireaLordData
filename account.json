@@ -172,7 +172,7 @@
         "transaction_id": "697420260",
         "amount": "300",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "2026-12-23 16:18:31",
         "deposit_type": "token",
         "coins_count": 100,
