@@ -247,7 +247,7 @@
         "transaction_id": "857544b9c2f00f134166619ac4d7bf62",
         "amount": "6",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٣ ٢١:٤٩:٠٤",
         "deposit_type": "money",
         "deducted": true,
