@@ -3260,5 +3260,12 @@
         "prize_text": "5",
         "prize_type": "token",
         "time": "2026-12-23 20:45:20"
+    },
+    {
+        "player_name": "حسين",
+        "player_phone": "سوريا +963 932835959",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-23 20:47:49"
     }
 ]
