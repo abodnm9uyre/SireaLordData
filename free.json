@@ -19,5 +19,12 @@
         "weight": 50,
         "type": "none",
         "amount": 0
+    },
+    {
+        "text": "300ل.س",
+        "image_url": "",
+        "weight": 1,
+        "type": "lira",
+        "amount": 300
     }
 ]
