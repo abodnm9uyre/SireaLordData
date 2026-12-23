@@ -2462,5 +2462,12 @@
         "prize_text": "10",
         "prize_type": "token",
         "time": "2026-12-23 08:31:27"
+    },
+    {
+        "player_name": "محمد سهيل السهو",
+        "player_phone": "سوريا +963 0994153804",
+        "prize_text": "100 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-23 08:31:54"
     }
 ]
