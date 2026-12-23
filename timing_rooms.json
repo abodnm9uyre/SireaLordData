@@ -270,8 +270,8 @@
             "currency": "usd",
             "prize": 3,
             "status": "waiting",
-            "player1_id": "",
-            "player1_name": "",
+            "player1_id": "170856441",
+            "player1_name": "يحيى",
             "player1_distance": -1,
             "player1_position": -1,
             "player1_ready": false,
@@ -283,7 +283,8 @@
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
-            "created_at": "2026-12-20 15:09:57"
+            "created_at": "2026-12-23 22:02:34",
+            "refunded": false
         },
         {
             "match_id": "bfff5",
