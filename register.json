@@ -3092,5 +3092,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-23 17:25:04"
+    },
+    {
+        "player_name": "محمد سهيل السهو",
+        "player_phone": "سوريا +963 0994153804",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-23 17:39:37"
     }
 ]
