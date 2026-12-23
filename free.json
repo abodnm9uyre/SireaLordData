@@ -1,1 +1,9 @@
-[]
+[
+    {
+        "text": "10 توكين",
+        "image_url": "",
+        "weight": 25,
+        "type": "token",
+        "amount": 10
+    }
+]
