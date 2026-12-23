@@ -2637,5 +2637,12 @@
         "prize_text": "1 $",
         "prize_type": "usd",
         "time": "2026-12-23 10:20:35"
+    },
+    {
+        "player_name": "ايهاب",
+        "player_phone": "سوريا +963 933469280",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-23 10:39:44"
     }
 ]
