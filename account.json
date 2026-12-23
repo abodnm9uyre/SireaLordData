@@ -232,7 +232,7 @@
         "transaction_id": "698560616",
         "amount": "5",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٣ ٢١:٣٥:١٦",
         "deposit_type": "money",
         "coins_count": 0,
