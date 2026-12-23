@@ -2630,5 +2630,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-23 10:20:12"
+    },
+    {
+        "player_name": "محمد عبدو حمدان",
+        "player_phone": "سوريا +963 991798853",
+        "prize_text": "1 $",
+        "prize_type": "usd",
+        "time": "2026-12-23 10:20:35"
     }
 ]
