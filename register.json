@@ -3323,5 +3323,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-23 21:10:40"
+    },
+    {
+        "player_name": "احمد",
+        "player_phone": "سوريا +963 0996503998",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2026-12-23 21:11:02"
     }
 ]
