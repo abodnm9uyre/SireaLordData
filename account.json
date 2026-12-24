@@ -307,7 +307,7 @@
         "transaction_id": "c0d111816a65742b9007017850f13353",
         "amount": "700",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٤ ١٩:٤٠:١٤",
         "deposit_type": "money",
         "deducted": true,
