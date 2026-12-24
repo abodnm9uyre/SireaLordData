@@ -345,7 +345,7 @@
             "player2_name": "محمد",
             "player2_distance": -1,
             "player2_position": -1,
-            "player2_ready": false,
+            "player2_ready": true,
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
