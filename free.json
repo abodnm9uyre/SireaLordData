@@ -103,5 +103,12 @@
         "weight": 70,
         "type": "none",
         "amount": 0
+    },
+    {
+        "text": "5ل.س",
+        "image_url": "",
+        "weight": 10,
+        "type": "token",
+        "amount": 5
     }
 ]
