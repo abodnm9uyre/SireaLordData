@@ -1793,7 +1793,7 @@
         "security_code": "zxcvbnm",
         "gender": "ذكر",
         "governorate": "إدلب",
-        "coins": 0,
+        "coins": "10",
         "liras": 0,
         "usd": 0
     }
