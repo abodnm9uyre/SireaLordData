@@ -1623,7 +1623,7 @@
         "gender": "ذكر",
         "governorate": "اللاذقية",
         "coins": 0,
-        "liras": 0,
+        "liras": "10",
         "usd": 0
     }
 ]
