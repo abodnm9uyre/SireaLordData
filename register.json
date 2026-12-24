@@ -3869,5 +3869,12 @@
         "prize_text": "100 ل.س",
         "prize_type": "lira",
         "time": "2026-12-24 11:44:50"
+    },
+    {
+        "player_name": "طالب",
+        "player_phone": "سوريا +963 0940133834",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-24 11:56:41"
     }
 ]
