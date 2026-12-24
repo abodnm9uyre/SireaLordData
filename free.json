@@ -91,18 +91,18 @@
         "amount": 2
     },
     {
-        "text": "1 $",
-        "image_url": "",
-        "weight": 0,
-        "type": "usd",
-        "amount": 1
-    },
-    {
         "text": "5ل.س",
         "image_url": "",
         "weight": 10,
         "type": "token",
         "amount": 5
+    },
+    {
+        "text": "1 $",
+        "image_url": "",
+        "weight": 0,
+        "type": "usd",
+        "amount": 1
     },
     {
         "text": "حظ أوفر",
