@@ -4317,5 +4317,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-25 00:59:58"
+    },
+    {
+        "player_name": "عدنان محمد الاحمد",
+        "player_phone": "سوريا +963 981424876",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-25 01:02:46"
     }
 ]
