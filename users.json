@@ -1668,7 +1668,8 @@
         "governorate": "ريف دمشق",
         "coins": "5",
         "liras": 0,
-        "usd": 0
+        "usd": 0,
+        "deleted": true
     },
     {
         "id": "964666691",
