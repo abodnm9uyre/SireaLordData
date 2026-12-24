@@ -77,18 +77,18 @@
         "amount": 5
     },
     {
-        "text": "3 $",
-        "image_url": "",
-        "weight": 0,
-        "type": "usd",
-        "amount": 3
-    },
-    {
         "text": "5ل.س",
         "image_url": "",
         "weight": 10,
         "type": "token",
         "amount": 5
+    },
+    {
+        "text": "3 $",
+        "image_url": "",
+        "weight": 0,
+        "type": "usd",
+        "amount": 3
     },
     {
         "text": "2 $",
