@@ -1698,5 +1698,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "176926209",
+        "name": "ياسر عمار اليوسف",
+        "father": "عمار",
+        "lastname": "اليوسف",
+        "phone": "سوريا +963 930940231",
+        "password": "19901990",
+        "security_code": "zxcvbnm",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
