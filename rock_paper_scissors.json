@@ -32,7 +32,7 @@
             "player1_ready": false,
             "player2_id": "336645848",
             "player2_name": "محمد",
-            "player2_choice": "",
+            "player2_choice": "scissors",
             "player2_ready": false,
             "winner_id": "",
             "winner_name": "",
