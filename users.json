@@ -1666,7 +1666,7 @@
         "security_code": "ff123456789",
         "gender": "أنثى",
         "governorate": "ريف دمشق",
-        "coins": 0,
+        "coins": "10",
         "liras": 0,
         "usd": 0
     },
