@@ -49,18 +49,18 @@
         "amount": 50
     },
     {
-        "text": "حظ أوفر",
-        "image_url": "",
-        "weight": 60,
-        "type": "none",
-        "amount": 0
-    },
-    {
         "text": "25ل.س",
         "image_url": "",
         "weight": 5,
         "type": "lira",
         "amount": 25
+    },
+    {
+        "text": "حظ أوفر",
+        "image_url": "",
+        "weight": 60,
+        "type": "none",
+        "amount": 0
     },
     {
         "text": "5 $",
