@@ -1555,5 +1555,19 @@
         "coins": "10",
         "liras": "0",
         "usd": "0"
+    },
+    {
+        "id": "862724414",
+        "name": "abd",
+        "father": "saoak",
+        "lastname": "alafdl rapp",
+        "phone": "سوريا +963 998605197",
+        "password": "1234Kaab#",
+        "security_code": "abdalafdl05@",
+        "gender": "ذكر",
+        "governorate": "الرقة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
