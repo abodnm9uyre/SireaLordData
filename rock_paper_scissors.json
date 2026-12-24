@@ -99,6 +99,26 @@
             "prize_paid": false,
             "refunded": false,
             "created_at": "2026-12-24 14:27:01"
+        },
+        {
+            "match_id": "hfgy6",
+            "entry_fee": 250,
+            "currency": "lira",
+            "prize": 400,
+            "status": "waiting",
+            "player1_id": "",
+            "player1_name": "",
+            "player1_choice": "",
+            "player1_ready": false,
+            "player2_id": "",
+            "player2_name": "",
+            "player2_choice": "",
+            "player2_ready": false,
+            "winner_id": "",
+            "winner_name": "",
+            "prize_paid": false,
+            "refunded": false,
+            "created_at": "2026-12-24 14:27:19"
         }
     ]
 }
