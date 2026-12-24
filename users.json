@@ -1510,8 +1510,8 @@
         "security_code": "ا",
         "gender": "ذكر",
         "governorate": "حماة",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "0",
+        "liras": "1000",
+        "usd": "50"
     }
 ]
