@@ -4247,5 +4247,12 @@
         "prize_text": "10 توكين",
         "prize_type": "token",
         "time": "2026-12-26 23:39:31"
+    },
+    {
+        "player_name": "فاطمة",
+        "player_phone": "سوريا +963 980406134",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-30 23:44:08"
     }
 ]
