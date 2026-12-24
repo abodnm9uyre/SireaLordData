@@ -70,18 +70,18 @@
         "amount": 3
     },
     {
-        "text": "2 $",
-        "image_url": "",
-        "weight": 0,
-        "type": "usd",
-        "amount": 2
-    },
-    {
         "text": "25ل.س",
         "image_url": "",
         "weight": 5,
         "type": "lira",
         "amount": 25
+    },
+    {
+        "text": "2 $",
+        "image_url": "",
+        "weight": 0,
+        "type": "usd",
+        "amount": 2
     },
     {
         "text": "1 $",
