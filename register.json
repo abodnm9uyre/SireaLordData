@@ -3736,5 +3736,12 @@
         "prize_text": "50 ل.س",
         "prize_type": "lira",
         "time": "2026-12-24 10:33:56"
+    },
+    {
+        "player_name": "غازي أحمد الخليفة",
+        "player_phone": "سوريا +963 951275109",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-24 10:34:24"
     }
 ]
