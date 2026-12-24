@@ -1610,7 +1610,8 @@
         "governorate": "دير الزور",
         "coins": 0,
         "liras": 0,
-        "usd": 0
+        "usd": 0,
+        "deleted": true
     },
     {
         "id": "589220428",
