@@ -37,7 +37,7 @@
     {
         "text": "100ل.س",
         "image_url": "",
-        "weight": 30,
+        "weight": 0,
         "type": "lira",
         "amount": 100
     },
