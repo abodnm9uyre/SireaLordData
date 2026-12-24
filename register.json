@@ -4100,5 +4100,12 @@
         "prize_text": "10 توكين",
         "prize_type": "token",
         "time": "2026-12-24 20:57:59"
+    },
+    {
+        "player_name": "حمزه",
+        "player_phone": "سوريا +963 0997281251",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-24 21:01:59"
     }
 ]
