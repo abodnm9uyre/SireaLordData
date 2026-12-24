@@ -46,8 +46,8 @@
             "currency": "usd",
             "prize": 15,
             "status": "waiting",
-            "player1_id": "",
-            "player1_name": "",
+            "player1_id": "170856441",
+            "player1_name": "يحيى",
             "player1_choice": "",
             "player1_ready": false,
             "player2_id": "",
@@ -58,7 +58,7 @@
             "winner_name": "",
             "prize_paid": false,
             "refunded": false,
-            "created_at": ""
+            "created_at": "2026-12-24 10:59:38"
         },
         {
             "match_id": "rps_lira_1",
