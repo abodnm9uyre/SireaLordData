@@ -298,5 +298,20 @@
         "coins_count": 0,
         "tokens_added": true,
         "seen_by_user": true
+    },
+    {
+        "id": "105944823",
+        "name": "حيدر",
+        "phone": "سوريا +963 0981842449",
+        "type": "سحب",
+        "transaction_id": "c0d111816a65742b9007017850f13353",
+        "amount": "700",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٤ ١٩:٤٠:١٤",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
