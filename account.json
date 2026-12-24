@@ -262,7 +262,7 @@
         "transaction_id": "700307638",
         "amount": "0.30",
         "currency": "دولار",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "2026-12-24 15:46:48",
         "deposit_type": "token",
         "coins_count": 500,
