@@ -1796,5 +1796,19 @@
         "coins": "0",
         "liras": "50",
         "usd": 0
+    },
+    {
+        "id": "739372195",
+        "name": "خالد محمد الخالد",
+        "father": "محمد",
+        "lastname": "الخالد",
+        "phone": "سوريا +963 964856472",
+        "password": "19901990",
+        "security_code": "zxcvbnm",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
