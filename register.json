@@ -3701,5 +3701,12 @@
         "prize_text": "10",
         "prize_type": "token",
         "time": "2026-12-24 10:22:23"
+    },
+    {
+        "player_name": "مهند",
+        "player_phone": "سوريا +963 997125004",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-24 10:22:32"
     }
 ]
