@@ -1641,5 +1641,19 @@
         "liras": 0,
         "usd": 0,
         "deleted": true
+    },
+    {
+        "id": "696565502",
+        "name": "عمار محمد  اليوسف",
+        "father": "محمد",
+        "lastname": "اليوسف",
+        "phone": "سوريا +963 941863695",
+        "password": "19901990",
+        "security_code": "0953614007",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
