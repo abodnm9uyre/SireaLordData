@@ -4331,5 +4331,12 @@
         "prize_text": "50 ل.س",
         "prize_type": "lira",
         "time": "2026-12-25 01:07:44"
+    },
+    {
+        "player_name": "خالد محمد الخالد",
+        "player_phone": "سوريا +963 964856472",
+        "prize_text": "5 توكين",
+        "prize_type": "token",
+        "time": "2026-12-25 01:44:09"
     }
 ]
