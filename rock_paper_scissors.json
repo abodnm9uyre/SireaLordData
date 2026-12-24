@@ -106,8 +106,8 @@
             "currency": "lira",
             "prize": 400,
             "status": "waiting",
-            "player1_id": "281011889",
-            "player1_name": "Hasn",
+            "player1_id": "",
+            "player1_name": "",
             "player1_choice": "",
             "player1_ready": false,
             "player2_id": "",
@@ -117,8 +117,8 @@
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
-            "refunded": false,
-            "created_at": "2026-12-24 15:57:01"
+            "refunded": true,
+            "created_at": ""
         }
     ]
 }
