@@ -4205,5 +4205,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-24 23:16:38"
+    },
+    {
+        "player_name": "Olakh",
+        "player_phone": "سوريا +963 985354550",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-24 23:22:10"
     }
 ]
