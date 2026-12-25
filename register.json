@@ -4548,5 +4548,12 @@
         "prize_text": "50 ل.س",
         "prize_type": "lira",
         "time": "2026-12-25 10:53:44"
+    },
+    {
+        "player_name": "محمد سمير عزوز",
+        "player_phone": "سوريا +963 992490879",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-25 10:54:04"
     }
 ]
