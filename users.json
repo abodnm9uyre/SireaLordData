@@ -1964,5 +1964,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "421014031",
+        "name": "اسامه",
+        "father": "محمد",
+        "lastname": "محمد",
+        "phone": "سوريا +963 949086576",
+        "password": "Osama1978@",
+        "security_code": "Osama1978Osa",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
