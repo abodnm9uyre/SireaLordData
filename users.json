@@ -1838,5 +1838,19 @@
         "coins": "0",
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "249209323",
+        "name": "عيسى",
+        "father": "مصطفى",
+        "lastname": "عبدالله",
+        "phone": "سوريا +963 984 656 908",
+        "password": "qwer4T@$&!?#",
+        "security_code": "qwer12@$&!?#",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
