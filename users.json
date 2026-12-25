@@ -2273,5 +2273,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "706508970",
+        "name": "محمد",
+        "father": "طارق",
+        "lastname": "حيدان",
+        "phone": "سوريا +963 952712197",
+        "password": "hoska102030",
+        "security_code": "10203040",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
