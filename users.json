@@ -2020,5 +2020,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "394979806",
+        "name": "محمد",
+        "father": "يوسف",
+        "lastname": "عياط",
+        "phone": "سوريا +963 0986803192",
+        "password": "1234AAAA",
+        "security_code": "1234qwerAAAA",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
