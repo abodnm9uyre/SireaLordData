@@ -4450,5 +4450,12 @@
         "prize_text": "50",
         "prize_type": "token",
         "time": "2026-12-25 08:31:21"
+    },
+    {
+        "player_name": "emad",
+        "player_phone": "سوريا +963 997116856",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-25 09:06:19"
     }
 ]
