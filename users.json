@@ -1992,5 +1992,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "180753471",
+        "name": "غاده",
+        "father": "محمود",
+        "lastname": "دردر",
+        "phone": "سوريا +963 0934839379",
+        "password": "zxcvbnm44444",
+        "security_code": "zxcvbnmasdfg",
+        "gender": "ذكر",
+        "governorate": "حمص",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
