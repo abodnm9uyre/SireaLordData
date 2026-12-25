@@ -1866,5 +1866,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "194572859",
+        "name": "رائد",
+        "father": "خالد",
+        "lastname": "جواد",
+        "phone": "سوريا +963 0949611684",
+        "password": "ers800700rr",
+        "security_code": "1234567890",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
