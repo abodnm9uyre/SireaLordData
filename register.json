@@ -4702,5 +4702,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-25 13:11:59"
+    },
+    {
+        "player_name": "يوسف محمد الاحمد",
+        "player_phone": "سوريا +963 934093210",
+        "prize_text": "5 توكين",
+        "prize_type": "token",
+        "time": "2026-12-25 13:12:25"
     }
 ]
