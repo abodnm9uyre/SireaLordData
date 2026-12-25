@@ -1824,5 +1824,19 @@
         "coins": "0",
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "747866589",
+        "name": "مجد",
+        "father": "حمود",
+        "lastname": "السليم",
+        "phone": "سوريا +963 0969681541",
+        "password": "magd1234",
+        "security_code": "magd12341234",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
