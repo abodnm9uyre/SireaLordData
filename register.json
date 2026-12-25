@@ -5045,5 +5045,12 @@
         "prize_text": "1 $",
         "prize_type": "usd",
         "time": "2026-12-25 18:16:56"
+    },
+    {
+        "player_name": "ايمان عبد الكريم ردزيه",
+        "player_phone": "سوريا +963 988716879",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-25 18:17:10"
     }
 ]
