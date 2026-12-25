@@ -4443,5 +4443,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-25 08:30:02"
+    },
+    {
+        "player_name": "محمد طحان الطحان",
+        "player_phone": "سوريا +963 988461132",
+        "prize_text": "50",
+        "prize_type": "token",
+        "time": "2026-12-25 08:31:21"
     }
 ]
