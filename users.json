@@ -1810,5 +1810,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "693675594",
+        "name": "خليل",
+        "father": "هشام",
+        "lastname": "جديد",
+        "phone": "سوريا +963 0956302072",
+        "password": "adhmAM12",
+        "security_code": "adhmAM12adhm",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
