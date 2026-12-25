@@ -341,7 +341,7 @@
         "timestamp": "٢٠٢٦-١٢-٢٥ ٠٢:٤٣:٢١",
         "deposit_type": "token",
         "coins_count": 100,
-        "tokens_added": false,
+        "tokens_added": true,
         "seen_by_user": false
     },
     {
