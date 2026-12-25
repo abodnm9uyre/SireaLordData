@@ -1894,5 +1894,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "682940106",
+        "name": "خالد",
+        "father": "محمد",
+        "lastname": "المحمود",
+        "phone": "سوريا +963 952684284",
+        "password": "19901990",
+        "security_code": "zxcvbnm",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
