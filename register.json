@@ -5080,5 +5080,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2026-12-25 18:39:34"
+    },
+    {
+        "player_name": "أحمد",
+        "player_phone": "سوريا +963 0940270996",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-25 18:40:05"
     }
 ]
