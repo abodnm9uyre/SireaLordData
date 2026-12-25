@@ -4821,5 +4821,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-25 14:28:04"
+    },
+    {
+        "player_name": "ديانا",
+        "player_phone": "سوريا +963 935813131",
+        "prize_text": "5 توكين",
+        "prize_type": "token",
+        "time": "2026-12-25 14:30:55"
     }
 ]
