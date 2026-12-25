@@ -352,7 +352,7 @@
         "transaction_id": "702107304",
         "amount": "300",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٥ ٠٦:٣٦:٤٢",
         "deposit_type": "money",
         "coins_count": 0,
