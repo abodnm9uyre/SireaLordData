@@ -1852,5 +1852,19 @@
         "coins": "0",
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "690303122",
+        "name": "emad",
+        "father": "emad",
+        "lastname": "emad",
+        "phone": "سوريا +963 997116856",
+        "password": "fadi098098",
+        "security_code": "fadi098098",
+        "gender": "ذكر",
+        "governorate": "اللاذقية",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
