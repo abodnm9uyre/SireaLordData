@@ -5360,5 +5360,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2026-12-26 01:42:42"
+    },
+    {
+        "player_name": "محمد احمد الاحمد",
+        "player_phone": "سوريا +963 943618846",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 01:43:16"
     }
 ]
