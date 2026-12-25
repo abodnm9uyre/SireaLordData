@@ -2160,5 +2160,19 @@
         "coins": "0",
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "687734339",
+        "name": "بلال",
+        "father": "عبد الرحمن",
+        "lastname": "القصار بني المرجه",
+        "phone": "سوريا +963 996617525",
+        "password": "fbg511980",
+        "security_code": "fbg511980",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
