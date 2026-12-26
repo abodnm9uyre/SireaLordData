@@ -412,7 +412,7 @@
         "transaction_id": "704115446",
         "amount": "0.15",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٦ ٠١:٥٠:٥٠",
         "deposit_type": "money",
         "coins_count": 0,
