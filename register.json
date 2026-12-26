@@ -6312,5 +6312,12 @@
         "prize_text": "50 ل.س",
         "prize_type": "lira",
         "time": "2026-12-26 16:19:04"
+    },
+    {
+        "player_name": "يوسف محمد الاحمد",
+        "player_phone": "سوريا +963 952888796",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 16:24:01"
     }
 ]
