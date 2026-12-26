@@ -5906,5 +5906,12 @@
         "prize_text": "10ل.س",
         "prize_type": "lira",
         "time": "2026-12-26 12:04:42"
+    },
+    {
+        "player_name": "محمد طارق حيدان",
+        "player_phone": "سوريا +963 952712197",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2026-12-26 12:06:59"
     }
 ]
