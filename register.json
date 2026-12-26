@@ -5612,5 +5612,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2026-12-26 10:57:06"
+    },
+    {
+        "player_name": "محمود",
+        "player_phone": "سوريا +963 0985499055",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 10:58:50"
     }
 ]
