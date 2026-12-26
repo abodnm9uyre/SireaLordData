@@ -2521,5 +2521,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "529843172",
+        "name": "ولاء",
+        "father": "بدر",
+        "lastname": "الحاج",
+        "phone": "سوريا +963 939689142",
+        "password": "0987654321",
+        "security_code": "wwwwww111111",
+        "gender": "أنثى",
+        "governorate": "اللاذقية",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
