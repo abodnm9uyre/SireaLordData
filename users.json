@@ -2449,5 +2449,19 @@
         "liras": 0,
         "usd": 0,
         "deleted": true
+    },
+    {
+        "id": "689995164",
+        "name": "زريف",
+        "father": "غزوان",
+        "lastname": "بركات",
+        "phone": "سوريا +963 09914836605",
+        "password": "Aa1234567",
+        "security_code": "qwertyuioplk",
+        "gender": "أنثى",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
