@@ -2356,6 +2356,7 @@
         "governorate": "دمشق",
         "coins": "0",
         "liras": 0,
-        "usd": 0
+        "usd": 0,
+        "deleted": true
     }
 ]
