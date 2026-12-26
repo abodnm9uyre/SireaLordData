@@ -6515,5 +6515,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-26 17:50:16"
+    },
+    {
+        "player_name": "مها محمد الاحمد",
+        "player_phone": "سوريا +963 945685452",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-26 17:52:19"
     }
 ]
