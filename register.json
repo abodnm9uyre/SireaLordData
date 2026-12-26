@@ -5871,5 +5871,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-26 11:56:02"
+    },
+    {
+        "player_name": "ياسين سليمان مفضي",
+        "player_phone": "سوريا +963 993671489",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-26 11:56:20"
     }
 ]
