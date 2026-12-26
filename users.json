@@ -2432,7 +2432,8 @@
         "governorate": "إدلب",
         "coins": 0,
         "liras": "5",
-        "usd": 0
+        "usd": 0,
+        "deleted": true
     },
     {
         "id": "892031811",
