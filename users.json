@@ -2719,5 +2719,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "595701849",
+        "name": "عمر",
+        "father": "حسن",
+        "lastname": "سمعو",
+        "phone": "سوريا +963 0947386984",
+        "password": "HOMARHSN",
+        "security_code": "0000",
+        "gender": "ذكر",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
