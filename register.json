@@ -6158,5 +6158,12 @@
         "prize_text": "50",
         "prize_type": "token",
         "time": "2026-12-26 14:06:05"
+    },
+    {
+        "player_name": "ياسين",
+        "player_phone": "سوريا +963 953514012",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 14:08:39"
     }
 ]
