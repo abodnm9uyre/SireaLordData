@@ -5458,5 +5458,12 @@
         "prize_text": "25ل.س",
         "prize_type": "lira",
         "time": "2026-12-26 05:57:49"
+    },
+    {
+        "player_name": "بديع",
+        "player_phone": "سوريا +963 0937 782 106",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 06:31:09"
     }
 ]
