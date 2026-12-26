@@ -2562,7 +2562,8 @@
         "governorate": "دمشق",
         "coins": 0,
         "liras": "10",
-        "usd": 0
+        "usd": 0,
+        "deleted": true
     },
     {
         "id": "525564522",
