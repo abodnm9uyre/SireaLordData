@@ -5976,5 +5976,12 @@
         "prize_text": "25ل.س",
         "prize_type": "lira",
         "time": "2026-12-26 12:32:50"
+    },
+    {
+        "player_name": "رأفت",
+        "player_phone": "سوريا +963 992658788",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 12:33:19"
     }
 ]
