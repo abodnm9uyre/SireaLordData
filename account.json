@@ -532,7 +532,7 @@
         "transaction_id": "836153659",
         "amount": "100",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٦ ١٥:٠٥:٠٦",
         "deposit_type": "money",
         "coins_count": 0,
