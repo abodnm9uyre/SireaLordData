@@ -2372,5 +2372,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "194960947",
+        "name": "زريف",
+        "father": "غزوان",
+        "lastname": "بركات",
+        "phone": "سوريا +963 980850953",
+        "password": "As123456",
+        "security_code": "qwertyuiopas",
+        "gender": "ذكر",
+        "governorate": "اللاذقية",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
