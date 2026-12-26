@@ -577,7 +577,7 @@
         "transaction_id": "123456789",
         "amount": "25",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٦ ١٧:٣٢:٥٦",
         "deposit_type": "money",
         "coins_count": 0,
