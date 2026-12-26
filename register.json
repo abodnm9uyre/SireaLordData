@@ -6767,5 +6767,12 @@
         "prize_text": "100 ل.س",
         "prize_type": "lira",
         "time": "2026-12-26 21:50:31"
+    },
+    {
+        "player_name": "فهد",
+        "player_phone": "سوريا +963 0987404714",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-26 21:51:33"
     }
 ]
