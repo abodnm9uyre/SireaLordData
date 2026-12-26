@@ -2748,5 +2748,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "705170550",
+        "name": "سغيان",
+        "father": "مدلول",
+        "lastname": "العواد",
+        "phone": "سوريا +963 986 768 976",
+        "password": "ail505ail",
+        "security_code": "ail505",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
