@@ -6284,5 +6284,12 @@
         "prize_text": "5",
         "prize_type": "token",
         "time": "2026-12-26 15:20:59"
+    },
+    {
+        "player_name": "يامن",
+        "player_phone": "سوريا +963 980151567",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 15:21:58"
     }
 ]
