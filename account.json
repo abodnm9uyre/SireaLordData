@@ -457,7 +457,7 @@
         "transaction_id": "521234576",
         "amount": "25",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٦ ١١:١١:٢٧",
         "deposit_type": "money",
         "coins_count": 0,
