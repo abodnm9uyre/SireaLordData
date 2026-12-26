@@ -5542,5 +5542,12 @@
         "prize_text": "10 توكين",
         "prize_type": "token",
         "time": "2026-12-26 09:21:54"
+    },
+    {
+        "player_name": "حيدرة",
+        "player_phone": "سوريا +963 0980269328",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-26 09:22:05"
     }
 ]
