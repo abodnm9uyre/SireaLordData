@@ -2660,7 +2660,7 @@
         "gender": "أنثى",
         "governorate": "حمص",
         "coins": 0,
-        "liras": 0,
+        "liras": "25",
         "usd": 0
     }
 ]
