@@ -6480,5 +6480,12 @@
         "prize_text": "25ل.س",
         "prize_type": "lira",
         "time": "2026-12-26 17:41:37"
+    },
+    {
+        "player_name": "مها فراس يونس",
+        "player_phone": "سوريا +963 983186037",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2026-12-26 17:42:02"
     }
 ]
