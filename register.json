@@ -7747,5 +7747,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-27 15:25:39"
+    },
+    {
+        "player_name": "حسين",
+        "player_phone": "سوريا +963 937715917",
+        "prize_text": "5 توكين",
+        "prize_type": "token",
+        "time": "2026-12-27 15:41:49"
     }
 ]
