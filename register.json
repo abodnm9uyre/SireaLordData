@@ -7096,5 +7096,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-27 10:31:56"
+    },
+    {
+        "player_name": "مها فراس يونس",
+        "player_phone": "سوريا +963 983186037",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-27 10:32:39"
     }
 ]
