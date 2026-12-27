@@ -8069,5 +8069,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-27 18:38:12"
+    },
+    {
+        "player_name": "فريده",
+        "player_phone": "سوريا +963 0995310452",
+        "prize_text": "25ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-27 19:25:56"
     }
 ]
