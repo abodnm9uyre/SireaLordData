@@ -7362,5 +7362,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-27 11:14:59"
+    },
+    {
+        "player_name": "مروان",
+        "player_phone": "سوريا +963 935972138",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-27 11:16:11"
     }
 ]
