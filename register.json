@@ -7621,5 +7621,12 @@
         "prize_text": "25ل.س",
         "prize_type": "lira",
         "time": "2026-12-27 14:05:46"
+    },
+    {
+        "player_name": "نورهان",
+        "player_phone": "سوريا +963 962430521",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-27 14:18:23"
     }
 ]
