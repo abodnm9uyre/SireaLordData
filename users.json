@@ -2874,5 +2874,19 @@
         "coins": "5",
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "596484797",
+        "name": "بشير",
+        "father": "محمد",
+        "lastname": "الخالد",
+        "phone": "سوريا +963 956321478",
+        "password": "19901990",
+        "security_code": "lzxczxc",
+        "gender": "ذكر",
+        "governorate": "دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
