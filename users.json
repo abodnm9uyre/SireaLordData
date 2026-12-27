@@ -3348,8 +3348,8 @@
         "security_code": "خ",
         "gender": "ذكر",
         "governorate": "ريف دمشق",
-        "coins": 0,
-        "liras": 0,
-        "usd": 0
+        "coins": "0",
+        "liras": "5000",
+        "usd": "10"
     }
 ]
