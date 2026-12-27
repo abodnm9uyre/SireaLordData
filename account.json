@@ -778,5 +778,20 @@
         "coins_count": 50,
         "tokens_added": false,
         "seen_by_user": true
+    },
+    {
+        "id": "620525560",
+        "name": "غازي",
+        "phone": "سوريا +963 951275109",
+        "type": "سحب",
+        "transaction_id": "0a65ebecdd5bd51d7c3195bae28b35b4",
+        "amount": "700",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٨ ٠٢:٣١:٢٠",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
