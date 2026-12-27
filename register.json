@@ -7369,5 +7369,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2026-12-27 11:16:11"
+    },
+    {
+        "player_name": "يسرى",
+        "player_phone": "سوريا +963 998144296",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-27 11:19:36"
     }
 ]
