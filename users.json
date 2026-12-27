@@ -3196,5 +3196,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "777463179",
+        "name": "فريده",
+        "father": "احمد",
+        "lastname": "سراج",
+        "phone": "سوريا +963 0995310452",
+        "password": "12345678",
+        "security_code": "123456789000",
+        "gender": "أنثى",
+        "governorate": "حلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
