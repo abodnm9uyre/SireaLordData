@@ -379,8 +379,8 @@
             "currency": "lira",
             "prize": 250,
             "status": "waiting",
-            "player1_id": "",
-            "player1_name": "",
+            "player1_id": "390982990",
+            "player1_name": "أحمد",
             "player1_distance": -1,
             "player1_position": -1,
             "player1_ready": false,
@@ -392,8 +392,8 @@
             "winner_id": "",
             "winner_name": "",
             "prize_paid": false,
-            "created_at": "",
-            "refunded": true
+            "created_at": "2026-12-27 22:00:08",
+            "refunded": false
         }
     ]
 }
