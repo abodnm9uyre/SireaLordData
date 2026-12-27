@@ -667,7 +667,7 @@
         "transaction_id": "707998195",
         "amount": "140",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٧ ١٥:٢١:٤٢",
         "deposit_type": "money",
         "coins_count": 0,
