@@ -10,7 +10,7 @@
         "gender": "ذكر",
         "governorate": "إدلب",
         "coins": "65",
-        "liras": "2450",
+        "liras": "3150",
         "usd": "51.0"
     },
     {
@@ -432,7 +432,7 @@
         "gender": "ذكر",
         "governorate": "دير الزور",
         "coins": "0",
-        "liras": "10",
+        "liras": "160",
         "usd": 0
     },
     {
@@ -3307,7 +3307,7 @@
         "gender": "ذكر",
         "governorate": "دير الزور",
         "coins": "0",
-        "liras": "0",
+        "liras": "300",
         "usd": "0"
     }
 ]
