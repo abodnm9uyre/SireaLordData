@@ -733,5 +733,20 @@
         "coins_count": 50,
         "tokens_added": true,
         "seen_by_user": false
+    },
+    {
+        "id": "700575056",
+        "name": "علوش",
+        "phone": "سوريا +963 0981215026",
+        "type": "سحب",
+        "transaction_id": "1a9128ab4e8bf72890524453cd913db6",
+        "amount": "10",
+        "currency": "دولار",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٧ ٢٢:٢٤:٥٠",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
