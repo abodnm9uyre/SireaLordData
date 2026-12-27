@@ -8272,5 +8272,12 @@
         "prize_text": "10 توكين",
         "prize_type": "token",
         "time": "2026-12-27 22:12:34"
+    },
+    {
+        "player_name": "علوش",
+        "player_phone": "سوريا +963 0981215026",
+        "prize_text": "10 $",
+        "prize_type": "usd",
+        "time": "2026-12-27 22:19:22"
     }
 ]
