@@ -3042,5 +3042,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "134458935",
+        "name": "مصطفى",
+        "father": "عبد الكريم",
+        "lastname": "قصاب",
+        "phone": "سوريا +963 0992710475",
+        "password": "@safe1990",
+        "security_code": "safe1990@$",
+        "gender": "ذكر",
+        "governorate": "اللاذقية",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
