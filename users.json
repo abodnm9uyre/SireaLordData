@@ -3379,5 +3379,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "531328260",
+        "name": "محمد",
+        "father": "خالد",
+        "lastname": "ابرص",
+        "phone": "سوريا +963 0993951930",
+        "password": "as12345as12345",
+        "security_code": "011111111111",
+        "gender": "ذكر",
+        "governorate": "إدلب",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
