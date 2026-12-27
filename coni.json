@@ -4,9 +4,9 @@
         {
             "id": "pack_1",
             "coins": 50,
-            "price": 300,
+            "price": 250,
             "usd_price": 2,
-            "label": "الأكثر مبيعا",
+            "label": "عرض خاص 24 ساعة",
             "available": true
         },
         {
