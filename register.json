@@ -7061,5 +7061,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2026-12-27 09:06:01"
+    },
+    {
+        "player_name": "غير معروف",
+        "player_phone": "غير معروف",
+        "prize_text": "10ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-27 09:08:03"
     }
 ]
