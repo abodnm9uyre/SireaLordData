@@ -8090,5 +8090,12 @@
         "prize_text": "10",
         "prize_type": "token",
         "time": "2026-12-27 19:48:31"
+    },
+    {
+        "player_name": "زياد خفاف مدنية",
+        "player_phone": "سوريا +963 995783433",
+        "prize_text": "50 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-27 19:48:53"
     }
 ]
