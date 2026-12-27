@@ -7404,5 +7404,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2026-12-27 11:36:40"
+    },
+    {
+        "player_name": "عدنان",
+        "player_phone": "سوريا +963 956852341",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-27 11:40:04"
     }
 ]
