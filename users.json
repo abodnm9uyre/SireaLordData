@@ -3098,5 +3098,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "551578448",
+        "name": "علي",
+        "father": "شيخو",
+        "lastname": "الشيخو",
+        "phone": "سوريا +963 967383561",
+        "password": "ahmed1960",
+        "security_code": "ahmed1960",
+        "gender": "ذكر",
+        "governorate": "دير الزور",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
