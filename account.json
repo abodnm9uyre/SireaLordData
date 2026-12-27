@@ -748,5 +748,20 @@
         "deducted": true,
         "refunded": false,
         "seen_by_user": true
+    },
+    {
+        "id": "291053777",
+        "name": "حسين",
+        "phone": "سوريا +963 953470841",
+        "type": "سحب",
+        "transaction_id": "7d210a1415917b81cc4b6a368246e5e8",
+        "amount": "10",
+        "currency": "دولار",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٨ ٠٠:٣٠:٥٩",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
