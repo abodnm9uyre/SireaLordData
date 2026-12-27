@@ -8153,5 +8153,12 @@
         "prize_text": "10ل.س",
         "prize_type": "lira",
         "time": "2026-12-27 20:42:23"
+    },
+    {
+        "player_name": "غازي",
+        "player_phone": "سوريا +963 951275109",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-27 20:52:46"
     }
 ]
