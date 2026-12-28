@@ -892,7 +892,7 @@
         "transaction_id": "710453474",
         "amount": "250",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٨ ١٥:٤٢:٤٩",
         "deposit_type": "token",
         "coins_count": 50,
