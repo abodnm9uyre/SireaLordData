@@ -3390,9 +3390,9 @@
         "security_code": "011111111111",
         "gender": "ذكر",
         "governorate": "إدلب",
-        "coins": 0,
+        "coins": "50",
         "liras": "5",
-        "usd": 0
+        "usd": "0"
     },
     {
         "id": "288101428",
