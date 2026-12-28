@@ -9140,5 +9140,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2026-12-28 12:49:11"
+    },
+    {
+        "player_name": "حلا هيثم يزبك",
+        "player_phone": "سوريا +963 0981974530",
+        "prize_text": "100 ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-28 12:50:28"
     }
 ]
