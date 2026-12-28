@@ -3433,7 +3433,7 @@
         "gender": "ذكر",
         "governorate": "حمص",
         "coins": 0,
-        "liras": 0,
+        "liras": "5",
         "usd": 0
     }
 ]
