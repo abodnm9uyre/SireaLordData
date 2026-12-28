@@ -922,7 +922,7 @@
         "transaction_id": "703289278",
         "amount": "900",
         "currency": "دولار",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٨ ٢١:٠٢:١٩",
         "deposit_type": "money",
         "coins_count": 0,
