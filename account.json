@@ -772,7 +772,7 @@
         "transaction_id": "709524479",
         "amount": "250",
         "currency": "ليرة",
-        "status": "success",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٨ ٠٢:٢٣:٠٦",
         "deposit_type": "token",
         "coins_count": 50,
