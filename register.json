@@ -9133,5 +9133,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-28 12:45:23"
+    },
+    {
+        "player_name": "حلا",
+        "player_phone": "سوريا +963 0981974530",
+        "prize_text": "5 توكين",
+        "prize_type": "token",
+        "time": "2026-12-28 12:49:11"
     }
 ]
