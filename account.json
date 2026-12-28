@@ -928,5 +928,20 @@
         "coins_count": 0,
         "tokens_added": false,
         "seen_by_user": true
+    },
+    {
+        "id": "495375132",
+        "name": "أحمد",
+        "phone": "سوريا +963 930552409",
+        "type": "سحب",
+        "transaction_id": "0a65ebecdd5bd51d7c3195bae28b35b4",
+        "amount": "705",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٩ ٠٠:١٤:٥٢",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
