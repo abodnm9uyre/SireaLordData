@@ -958,5 +958,20 @@
         "deducted": true,
         "refunded": false,
         "seen_by_user": false
+    },
+    {
+        "id": "931135577",
+        "name": "حسين جمعه محمد حسن",
+        "phone": "سوريا +963 937715917",
+        "type": "إيداع",
+        "transaction_id": "712011822",
+        "amount": "250",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٩ ٠٢:٠٠:٤٦",
+        "deposit_type": "token",
+        "coins_count": 50,
+        "tokens_added": false,
+        "seen_by_user": false
     }
 ]
