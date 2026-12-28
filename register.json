@@ -8678,5 +8678,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-28 09:03:21"
+    },
+    {
+        "player_name": "ديانا",
+        "player_phone": "سوريا +963 935813131",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-28 09:25:28"
     }
 ]
