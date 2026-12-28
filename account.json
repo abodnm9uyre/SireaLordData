@@ -793,5 +793,20 @@
         "deducted": true,
         "refunded": false,
         "seen_by_user": true
+    },
+    {
+        "id": "531328260",
+        "name": "محمد",
+        "phone": "سوريا +963 0993951930",
+        "type": "إيداع",
+        "transaction_id": "709524479",
+        "amount": "250",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٢٨ ٠٣:٠١:٢٩",
+        "deposit_type": "token",
+        "coins_count": 50,
+        "tokens_added": false,
+        "seen_by_user": false
     }
 ]
