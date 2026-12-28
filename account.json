@@ -802,7 +802,7 @@
         "transaction_id": "709524479",
         "amount": "250",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٨ ٠٣:٠١:٢٩",
         "deposit_type": "token",
         "coins_count": 50,
