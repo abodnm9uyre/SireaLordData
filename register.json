@@ -9077,5 +9077,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2026-12-28 12:34:46"
+    },
+    {
+        "player_name": "أحمد محمود كردي",
+        "player_phone": "سوريا +963 934644349",
+        "prize_text": "10",
+        "prize_type": "token",
+        "time": "2026-12-28 12:43:43"
     }
 ]
