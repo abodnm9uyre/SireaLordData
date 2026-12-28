@@ -3533,5 +3533,19 @@
         "coins": 0,
         "liras": "5",
         "usd": 0
+    },
+    {
+        "id": "362173798",
+        "name": "معتز",
+        "father": "ايمن",
+        "lastname": "المصري",
+        "phone": "سوريا +963 937606729",
+        "password": "ابو الجود الحمصي",
+        "security_code": "0955337729",
+        "gender": "ذكر",
+        "governorate": "حمص",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
