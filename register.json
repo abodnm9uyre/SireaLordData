@@ -9945,5 +9945,12 @@
         "prize_text": "25ل.س",
         "prize_type": "lira",
         "time": "2026-12-29 07:27:16"
+    },
+    {
+        "player_name": "يسرى",
+        "player_phone": "سوريا +963 998144296",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-29 07:50:53"
     }
 ]
