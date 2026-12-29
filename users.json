@@ -2491,9 +2491,9 @@
         "security_code": "osama osama",
         "gender": "ذكر",
         "governorate": "اللاذقية",
-        "coins": "0",
+        "coins": "50",
         "liras": "450",
-        "usd": 0
+        "usd": "0"
     },
     {
         "id": "621775871",
