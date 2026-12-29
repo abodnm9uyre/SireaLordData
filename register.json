@@ -10533,5 +10533,12 @@
         "prize_text": "50",
         "prize_type": "token",
         "time": "2026-12-29 21:11:04"
+    },
+    {
+        "player_name": "محمد خالد مجيد",
+        "player_phone": "سوريا +963 988024502",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-29 21:11:27"
     }
 ]
