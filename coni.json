@@ -11,10 +11,10 @@
         },
         {
             "id": "pack_2",
-            "coins": 120,
+            "coins": 150,
             "price": 600,
             "usd_price": 4,
-            "label": "موصى به",
+            "label": "عرض خاص 24 ساعة",
             "available": true
         },
         {
