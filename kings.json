@@ -92,9 +92,9 @@
             "entry_fee": 1,
             "currency": "usd",
             "max_players": 10,
-            "status": "active",
+            "status": "finished",
             "rules": "تعليمات المسابقة \n\nعند دخول سوف يتم خصم المبلغ وتنتظر حتى يكتمل العدد\n\nالجوائز \n\nالمركز الأول 5 $ 🥇\n\nالمركز الثاني 3 $ 🥈\n\nالمركز الثالث 1 $ 🥉",
-            "prize_paid": false,
+            "prize_paid": true,
             "winners": [
                 {
                     "rank": 1,
