@@ -1031,7 +1031,7 @@
         "timestamp": "2026-12-29 18:33:43",
         "deposit_type": "money",
         "coins_count": 0,
-        "tokens_added": false,
+        "tokens_added": true,
         "seen_by_user": false
     }
 ]
