@@ -787,7 +787,7 @@
         "transaction_id": "0a65ebecdd5bd51d7c3195bae28b35b4",
         "amount": "700",
         "currency": "ليرة",
-        "status": "failed",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٢٨ ٠٢:٣١:٢٠",
         "deposit_type": "money",
         "deducted": true,
