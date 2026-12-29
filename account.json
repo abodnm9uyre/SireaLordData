@@ -941,7 +941,7 @@
         "timestamp": "٢٠٢٦-١٢-٢٩ ٠٠:١٤:٥٢",
         "deposit_type": "money",
         "deducted": true,
-        "refunded": false,
+        "refunded": true,
         "seen_by_user": true
     },
     {
