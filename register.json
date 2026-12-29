@@ -10680,5 +10680,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-30 01:23:50"
+    },
+    {
+        "player_name": "اسمر",
+        "player_phone": "سوريا +963 984864043",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-30 01:24:17"
     }
 ]
