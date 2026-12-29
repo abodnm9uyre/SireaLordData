@@ -1072,7 +1072,7 @@
         "transaction_id": "714151276",
         "amount": "600",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٢٩ ٢٠:٠٩:٢٦",
         "deposit_type": "token",
         "coins_count": 150,
