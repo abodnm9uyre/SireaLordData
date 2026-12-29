@@ -10078,5 +10078,12 @@
         "prize_text": "25ل.س",
         "prize_type": "lira",
         "time": "2026-12-29 12:02:25"
+    },
+    {
+        "player_name": "محمد",
+        "player_phone": "سوريا +963 9684419422",
+        "prize_text": "10ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-29 12:04:06"
     }
 ]
