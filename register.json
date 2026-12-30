@@ -10848,5 +10848,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2026-12-30 05:16:35"
+    },
+    {
+        "player_name": "عبد العزيز",
+        "player_phone": "سوريا +963 0994579662",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-30 05:16:46"
     }
 ]
