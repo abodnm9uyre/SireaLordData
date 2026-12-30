@@ -3642,7 +3642,7 @@
         "security_code": "qwer1212qwer",
         "gender": "ذكر",
         "governorate": "حلب",
-        "coins": 0,
+        "coins": "10",
         "liras": 0,
         "usd": 0
     }
