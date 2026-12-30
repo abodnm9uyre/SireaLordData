@@ -7,7 +7,7 @@
         "transaction_id": "714859007",
         "amount": "5",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "2026-12-30 08:29:33",
         "deposit_type": "money",
         "coins_count": 0,
