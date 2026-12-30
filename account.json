@@ -88,5 +88,20 @@
         "coins_count": 0,
         "tokens_added": false,
         "seen_by_user": true
+    },
+    {
+        "id": "127318016",
+        "name": "زياد",
+        "phone": "سوريا +963 995783433",
+        "type": "سحب",
+        "transaction_id": "3578c5f89b4e9b81274de42cd3e1f6e6",
+        "amount": "705",
+        "currency": "ليرة",
+        "status": "pending",
+        "timestamp": "٢٠٢٦-١٢-٣٠ ٢٢:٤٢:٣٥",
+        "deposit_type": "money",
+        "deducted": true,
+        "refunded": false,
+        "seen_by_user": false
     }
 ]
