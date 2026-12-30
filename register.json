@@ -11331,5 +11331,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2026-12-30 18:12:55"
+    },
+    {
+        "player_name": "اسمر",
+        "player_phone": "سوريا +963 984864043",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-30 18:13:21"
     }
 ]
