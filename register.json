@@ -11534,5 +11534,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-30 22:50:13"
+    },
+    {
+        "player_name": "يزن",
+        "player_phone": "سوريا +963 0930245773",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-30 22:52:32"
     }
 ]
