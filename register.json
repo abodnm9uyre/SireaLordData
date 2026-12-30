@@ -11303,5 +11303,12 @@
         "prize_text": "10ل.س",
         "prize_type": "lira",
         "time": "2026-12-30 17:27:10"
+    },
+    {
+        "player_name": "زياد",
+        "player_phone": "سوريا +963 995783433",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-30 17:34:33"
     }
 ]
