@@ -3715,5 +3715,19 @@
         "coins": 0,
         "liras": "10",
         "usd": 0
+    },
+    {
+        "id": "175099520",
+        "name": "ناجي",
+        "father": "حماد",
+        "lastname": "المطر",
+        "phone": "سوريا +963 0984875640",
+        "password": "pWDD5Y7w",
+        "security_code": "0932569025jh",
+        "gender": "ذكر",
+        "governorate": "القامشلي",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
