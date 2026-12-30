@@ -37,7 +37,7 @@
         "transaction_id": "000000000",
         "amount": "8500",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٣٠ ١٣:٤٩:١٠",
         "deposit_type": "token",
         "coins_count": 1000,
