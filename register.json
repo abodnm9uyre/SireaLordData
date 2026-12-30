@@ -10792,5 +10792,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2026-12-30 03:27:33"
+    },
+    {
+        "player_name": "سمر",
+        "player_phone": "سوريا +963 996089235",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-30 03:46:38"
     }
 ]
