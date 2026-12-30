@@ -10883,5 +10883,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-30 05:17:27"
+    },
+    {
+        "player_name": "عبدالله",
+        "player_phone": "سوريا +963 994750840",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-30 05:32:44"
     }
 ]
