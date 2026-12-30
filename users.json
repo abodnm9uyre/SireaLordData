@@ -3673,5 +3673,19 @@
         "coins": "0",
         "liras": "495",
         "usd": 0
+    },
+    {
+        "id": "435144670",
+        "name": "انس",
+        "father": "حسين",
+        "lastname": "المطر",
+        "phone": "سوريا +963 0980423812",
+        "password": "Anas100y",
+        "security_code": "Anas111anas1",
+        "gender": "ذكر",
+        "governorate": "ريف دمشق",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
