@@ -11996,5 +11996,12 @@
         "prize_text": "20",
         "prize_type": "token",
         "time": "2028-03-02 10:50:34"
+    },
+    {
+        "player_name": "Raneem",
+        "player_phone": "سوريا +963 0932710962",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2028-03-03 10:50:46"
     }
 ]
