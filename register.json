@@ -12584,5 +12584,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2027-01-01 02:02:45"
+    },
+    {
+        "player_name": "حسين",
+        "player_phone": "سوريا +963 937715917",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2027-01-01 02:15:13"
     }
 ]
