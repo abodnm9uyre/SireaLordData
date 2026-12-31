@@ -12283,5 +12283,12 @@
         "prize_text": "10 توكين",
         "prize_type": "token",
         "time": "2026-12-31 17:12:44"
+    },
+    {
+        "player_name": "زريف",
+        "player_phone": "سوريا +963 0980858953",
+        "prize_text": "10ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-31 17:43:20"
     }
 ]
