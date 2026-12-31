@@ -116,7 +116,7 @@
         "timestamp": "٢٠٢٦-١٢-٣١ ٠٩:٢٧:٢٩",
         "deposit_type": "money",
         "coins_count": 0,
-        "tokens_added": false,
+        "tokens_added": true,
         "seen_by_user": true
     },
     {
