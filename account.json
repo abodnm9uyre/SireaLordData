@@ -202,7 +202,7 @@
         "transaction_id": "718641034",
         "amount": "0.57",
         "currency": "دولار",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٦-١٢-٣١ ١٤:١٢:٠٤",
         "deposit_type": "token",
         "coins_count": 1000,
