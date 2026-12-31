@@ -12451,5 +12451,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-31 18:26:39"
+    },
+    {
+        "player_name": "ناجي",
+        "player_phone": "سوريا +963 0932569025",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-31 19:29:10"
     }
 ]
