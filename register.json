@@ -12031,5 +12031,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-31 11:36:34"
+    },
+    {
+        "player_name": "محمد احمد علي",
+        "player_phone": "سوريا +963 932147440",
+        "prize_text": "10",
+        "prize_type": "token",
+        "time": "2026-12-31 11:37:37"
     }
 ]
