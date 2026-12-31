@@ -112,7 +112,7 @@
         "transaction_id": "717825476",
         "amount": "250",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "success",
         "timestamp": "٢٠٢٦-١٢-٣١ ٠٩:٢٧:٢٩",
         "deposit_type": "money",
         "coins_count": 0,
