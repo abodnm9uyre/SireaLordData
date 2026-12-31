@@ -12388,5 +12388,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-31 18:52:17"
+    },
+    {
+        "player_name": "ned",
+        "player_phone": "سوريا +963 930023718",
+        "prize_text": "10ل.س",
+        "prize_type": "lira",
+        "time": "2026-12-31 18:59:54"
     }
 ]
