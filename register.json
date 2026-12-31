@@ -12255,5 +12255,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2026-12-31 16:54:28"
+    },
+    {
+        "player_name": "انس",
+        "player_phone": "سوريا +963 0980423812",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2026-12-31 17:05:47"
     }
 ]
