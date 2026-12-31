@@ -11982,5 +11982,12 @@
         "prize_text": "10ل.س",
         "prize_type": "lira",
         "time": "2028-01-01 10:47:32"
+    },
+    {
+        "player_name": "Raneem",
+        "player_phone": "سوريا +963 0932710962",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2028-03-01 10:50:20"
     }
 ]
