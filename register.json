@@ -12276,5 +12276,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2026-12-31 17:10:23"
+    },
+    {
+        "player_name": "Anas",
+        "player_phone": "سوريا +963 0980423822",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2026-12-31 17:12:44"
     }
 ]
