@@ -3925,9 +3925,9 @@
         "security_code": "qwertyuiopa1",
         "gender": "ذكر",
         "governorate": "حلب",
-        "coins": 0,
+        "coins": "50",
         "liras": "255",
-        "usd": 0
+        "usd": "0"
     },
     {
         "id": "628172931",
