@@ -12913,5 +12913,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2027-01-01 13:20:18"
+    },
+    {
+        "player_name": "علي ممدوح شاهين",
+        "player_phone": "سوريا +963 991370818",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2027-01-01 13:20:38"
     }
 ]
