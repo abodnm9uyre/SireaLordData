@@ -13025,5 +13025,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2027-01-01 17:51:33"
+    },
+    {
+        "player_name": "اسمر",
+        "player_phone": "سوريا +963 984864043",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2027-01-01 17:58:59"
     }
 ]
