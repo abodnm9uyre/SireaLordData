@@ -13305,5 +13305,12 @@
         "prize_text": "5 توكين",
         "prize_type": "token",
         "time": "2027-01-02 02:46:58"
+    },
+    {
+        "player_name": "مها",
+        "player_phone": "سوريا +963 983186037",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2027-01-02 02:47:09"
     }
 ]
