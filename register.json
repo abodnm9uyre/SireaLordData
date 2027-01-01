@@ -13081,5 +13081,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2027-01-01 19:14:53"
+    },
+    {
+        "player_name": "محمد",
+        "player_phone": "سوريا +963 947897488",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2027-01-01 19:26:38"
     }
 ]
