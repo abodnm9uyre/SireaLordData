@@ -232,7 +232,7 @@
         "transaction_id": "098057068",
         "amount": "490",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "2027-01-01 18:54:03",
         "deposit_type": "token",
         "coins_count": 50,
