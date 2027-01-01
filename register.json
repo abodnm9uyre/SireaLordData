@@ -13235,5 +13235,12 @@
         "prize_text": "5",
         "prize_type": "token",
         "time": "2027-01-02 00:29:25"
+    },
+    {
+        "player_name": "اسامه",
+        "player_phone": "سوريا +963 939850455",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2027-01-02 00:30:43"
     }
 ]
