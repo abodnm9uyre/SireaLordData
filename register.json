@@ -13067,5 +13067,12 @@
         "prize_text": "10 توكين",
         "prize_type": "token",
         "time": "2027-01-01 19:14:16"
+    },
+    {
+        "player_name": "حسين",
+        "player_phone": "سوريا +963 937715917",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2027-01-01 19:14:30"
     }
 ]
