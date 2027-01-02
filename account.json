@@ -247,7 +247,7 @@
         "transaction_id": "722723222",
         "amount": "2.00",
         "currency": "دولار",
-        "status": "pending",
+        "status": "success",
         "timestamp": "2027-01-02 00:22:31",
         "deposit_type": "token",
         "coins_count": 50,
