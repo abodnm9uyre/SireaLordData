@@ -13613,5 +13613,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2027-01-02 14:39:39"
+    },
+    {
+        "player_name": "علوش",
+        "player_phone": "سوريا +963 0981215026",
+        "prize_text": "5ل.س",
+        "prize_type": "lira",
+        "time": "2027-01-02 14:41:15"
     }
 ]
