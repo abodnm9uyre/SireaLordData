@@ -4279,5 +4279,19 @@
         "coins": 0,
         "liras": 0,
         "usd": 0
+    },
+    {
+        "id": "257312954",
+        "name": "عبد الستار",
+        "father": "سليمان",
+        "lastname": "سليمان",
+        "phone": "سوريا +963 945300281",
+        "password": "Abdalstar",
+        "security_code": "1234512345",
+        "gender": "ذكر",
+        "governorate": "حماة",
+        "coins": 0,
+        "liras": 0,
+        "usd": 0
     }
 ]
