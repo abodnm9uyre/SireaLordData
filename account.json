@@ -277,7 +277,7 @@
         "transaction_id": "267268628",
         "amount": "1000",
         "currency": "ليرة",
-        "status": "pending",
+        "status": "failed",
         "timestamp": "٢٠٢٧-٠١-٠٢ ٠٠:٥٢:١٣",
         "deposit_type": "money",
         "coins_count": 0,
