@@ -13809,5 +13809,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2027-01-02 17:55:44"
+    },
+    {
+        "player_name": "يامن",
+        "player_phone": "سوريا +963 980151567",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2027-01-02 17:56:14"
     }
 ]
