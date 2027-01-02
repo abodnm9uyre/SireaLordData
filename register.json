@@ -13445,5 +13445,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2027-01-02 09:02:14"
+    },
+    {
+        "player_name": "اسامة زياد مدنية",
+        "player_phone": "سوريا +963 939105632",
+        "prize_text": "5",
+        "prize_type": "token",
+        "time": "2027-01-02 09:03:35"
     }
 ]
