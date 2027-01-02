@@ -13662,5 +13662,12 @@
         "prize_text": "حظ أوفر",
         "prize_type": "none",
         "time": "2027-01-02 15:38:16"
+    },
+    {
+        "player_name": "احمد",
+        "player_phone": "سوريا +963 991423360",
+        "prize_text": "10 توكين",
+        "prize_type": "token",
+        "time": "2027-01-02 15:38:28"
     }
 ]
