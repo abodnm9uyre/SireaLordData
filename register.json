@@ -13802,5 +13802,12 @@
         "prize_text": "5ل.س",
         "prize_type": "lira",
         "time": "2027-01-02 17:55:21"
+    },
+    {
+        "player_name": "يامن",
+        "player_phone": "سوريا +963 980151567",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2027-01-02 17:55:44"
     }
 ]
