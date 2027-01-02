@@ -13375,5 +13375,12 @@
         "prize_text": "5",
         "prize_type": "token",
         "time": "2027-01-02 05:08:19"
+    },
+    {
+        "player_name": "علي شيخو الشيخو",
+        "player_phone": "سوريا +963 967383561",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2027-01-02 05:08:35"
     }
 ]
