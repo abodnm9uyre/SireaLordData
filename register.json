@@ -13578,5 +13578,12 @@
         "prize_text": "10ل.س",
         "prize_type": "lira",
         "time": "2027-01-02 14:12:53"
+    },
+    {
+        "player_name": "محموظ محمد ديب الهر",
+        "player_phone": "سوريا +963 938657166",
+        "prize_text": "حظ أوفر",
+        "prize_type": "none",
+        "time": "2027-01-02 14:13:10"
     }
 ]
